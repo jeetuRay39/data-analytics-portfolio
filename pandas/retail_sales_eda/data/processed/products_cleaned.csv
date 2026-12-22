@@ -1,0 +1,95 @@
+product_id,product_name,category,unit_price,product_status,stock_quantity
+P001,Smart T-Shirt 1,Home & Kitchen,43351.7,Active,146
+P002,Pro Skincare Set 2,Books,3928.55,Active,403
+P003,Eco Backpack 3,Books,1353.07,Active,270
+P004,Eco Watch 4,Sports,23002.09,Active,335
+P005,Premium Notebook 5,Electronics,35303.5,Discontinued,62
+P006,Pro Headphones 6,Fashion,22556.28,Active,189
+P007,Pro Watch 7,Home & Kitchen,6069.43,Active,284
+P008,Everyday Headphones 8,Books,7898.75,Active,305
+P009,Premium Bottle 9,Electronics,768.64,Active,490
+P010,Smart Keyboard 10,Accessories,17999.18,Discontinued,221
+P011,Eco Shoes 11,Books,18192.14,Active,147
+P012,Pro Lamp 12,Electronics,14049.32,Active,279
+P013,Eco Keyboard 13,Home & Kitchen,17674.31,Active,163
+P014,Premium Bottle 14,Books,19771.25,Active,49
+P016,Eco T-Shirt 16,Books,33414.95,Active,11
+P017,Classic T-Shirt 17,Books,6303.95,Discontinued,492
+P018,Eco Backpack 18,Home & Kitchen,23606.79,Active,195
+P019,Smart Cookware 19,Fashion,33777.47,Active,399
+P020,Everyday Backpack 20,Electronics,15175.24,Active,139
+P021,Eco Headphones 21,Books,43881.02,Discontinued,238
+P022,Everyday Skincare Set 22,Sports,16301.56,Active,193
+P023,Classic Skincare Set 23,Fashion,11591.96,Active,121
+P024,Classic Bottle 24,Books,22970.8,Active,28
+P025,Premium T-Shirt 25,Beauty,16474.35,Active,288
+P027,Eco Mixer 27,Home & Kitchen,11284.6,Active,427
+P028,Classic Shoes 28,Electronics,25783.39,Active,96
+P029,Classic Watch 29,Fashion,36224.56,Active,454
+P031,Premium Backpack 31,Beauty,507.42,Active,383
+P032,Smart Skincare Set 32,Sports,11029.89,Discontinued,400
+P033,Pro Lamp 33,Accessories,8914.7,Active,8
+P034,Pro Mixer 34,Beauty,1222.37,Active,491
+P035,Eco Watch 35,Home & Kitchen,215.57,Active,58
+P036,Premium Watch 36,Fashion,23912.18,Discontinued,497
+P037,Premium Cookware 37,Electronics,43769.28,Active,52
+P038,Pro Watch 38,Electronics,41469.16,Active,239
+P039,Classic Shoes 39,Books,3957.87,Active,331
+P040,Pro Skincare Set 40,Accessories,17836.66,Active,227
+P041,Premium Backpack 41,Books,43395.19,Active,440
+P042,Everyday Cookware 42,Home & Kitchen,41682.98,Active,167
+P043,Classic Lamp 43,Beauty,12347.22,Active,404
+P044,Premium Headphones 44,Accessories,26374.16,Active,235
+P045,Classic Shoes 45,Beauty,14234.39,Active,498
+P046,Smart Notebook 46,Accessories,9462.48,Active,441
+P047,Eco Backpack 47,Electronics,4205.38,Active,115
+P048,Premium Headphones 48,Accessories,38567.31,Active,500
+P050,Classic Watch 50,Accessories,44581.85,Discontinued,289
+P051,Classic Notebook 51,Books,24822.92,Active,416
+P052,Classic Bottle 52,Accessories,6419.72,Active,71
+P053,Smart Keyboard 53,Fashion,37091.75,Active,303
+P054,Classic Bottle 54,Sports,11758.11,Active,106
+P055,Premium Headphones 55,Books,20037.89,Active,67
+P056,Classic T-Shirt 56,Electronics,42411.29,Discontinued,425
+P058,Premium Backpack 58,Home & Kitchen,9780.02,Active,233
+P059,Pro Skincare Set 59,Fashion,1704.03,Active,336
+P060,Pro Notebook 60,Home & Kitchen,22525.29,Active,49
+P061,Everyday Lamp 61,Home & Kitchen,17328.24,Active,327
+P062,Classic Watch 62,Accessories,24533.0,Active,250
+P063,Smart Skincare Set 63,Sports,35197.36,Active,203
+P064,Smart Skincare Set 64,Home & Kitchen,8214.74,Active,20
+P065,Classic Notebook 65,Accessories,35067.44,Active,397
+P066,Premium Headphones 66,Sports,44982.32,Active,341
+P067,Eco Bottle 67,Fashion,12103.74,Active,299
+P068,Everyday Mixer 68,Accessories,44222.51,Active,95
+P069,Eco Cookware 69,Fashion,26724.5,Active,472
+P070,Eco Mixer 70,Sports,1415.06,Active,293
+P071,Everyday Shoes 71,Fashion,37675.85,Active,94
+P072,Classic Lamp 72,Beauty,1852.67,Active,15
+P073,Smart Skincare Set 73,Sports,21587.81,Active,417
+P074,Premium Mixer 74,Fashion,15433.04,Active,16
+P075,Premium Headphones 75,Fashion,26459.42,Active,496
+P076,Eco Watch 76,Electronics,16905.55,Active,177
+P077,Premium Cookware 77,Home & Kitchen,14618.75,Discontinued,410
+P078,Eco Mixer 78,Books,43235.7,Active,367
+P079,Pro Mixer 79,Sports,31256.18,Active,345
+P080,Everyday Backpack 80,Sports,36678.27,Active,70
+P081,Eco Skincare Set 81,Fashion,32838.07,Discontinued,440
+P082,Classic T-Shirt 82,Accessories,43438.5,Active,476
+P083,Premium Keyboard 83,Accessories,43543.8,Active,484
+P084,Eco Headphones 84,Beauty,6457.86,Active,182
+P085,Classic Cookware 85,Home & Kitchen,7679.75,Active,233
+P086,Premium Cookware 86,Electronics,12044.78,Active,184
+P087,Eco Bottle 87,Home & Kitchen,35447.85,Active,202
+P088,Premium Watch 88,Beauty,33006.41,Discontinued,456
+P089,Everyday Headphones 89,Beauty,15902.72,Discontinued,408
+P090,Eco Lamp 90,Accessories,26075.79,Active,236
+P091,Classic Backpack 91,Electronics,35993.88,Active,168
+P092,Classic Mixer 92,Home & Kitchen,42832.05,Active,459
+P093,Classic Shoes 93,Beauty,7366.57,Active,178
+P094,Everyday Cookware 94,Sports,44339.63,Active,225
+P095,Everyday T-Shirt 95,Books,7550.12,Active,56
+P096,Premium Watch 96,Home & Kitchen,9368.94,Active,343
+P097,Classic Bottle 97,Home & Kitchen,13488.42,Discontinued,297
+P098,Premium Bottle 98,Sports,37817.47,Active,6
+P099,Eco Keyboard 99,Beauty,4080.13,Discontinued,107

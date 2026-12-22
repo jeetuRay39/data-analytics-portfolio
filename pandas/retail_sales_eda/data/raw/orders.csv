@@ -1,0 +1,1205 @@
+order_id,customer_id,order_date,ship_date,order_status,sales_channel,shipping_method
+O00001,C0085,2025-04-29,2025-05-02,Cancelled,In-store,Standard
+O00002,C0481,2024-04-28,2024-04-29,Delivered,Online,Express
+O00003,C0233,2024-11-11,2024-11-12,Delivered,Mobile App,Express
+O00004,C0292,2025-02-11,2025-02-18,Delivered,Mobile App,Express
+O00005,C0455,2025-04-27,,Cancelled,Mobile App,Standard
+O00006,C0339,2025-05-15,2025-05-22,Delivered,In-store,Same Day
+O00007,C0211,2025-11-07,2025-11-11,Delivered,Online,Standard
+O00008,C0289,2024-09-28,2024-09-29,Returned,Mobile App,Same Day
+O00009,C0371,2024-04-03,2024-04-09,Returned,In-store,Same Day
+O00010,C0020,2025-10-19,2025-10-21,Cancelled,Online,Express
+O00011,C0268,2025-07-11,2025-07-17,Shipped,Online,Same Day
+O00012,C0132,2025-01-31,2025-02-01,Delivered,Mobile App,Same Day
+O00013,C0162,2024-07-08,2024-07-14,Shipped,Online,Standard
+O00014,C0092,2025-01-14,2025-01-22,Delivered,In-store,Express
+O00015,C0403,2025-01-25,2025-01-26,Delivered,Online,Express
+O00016,C0020,2025-01-13,2025-01-20,Returned,In-store,Same Day
+O00017,C0265,2024-07-10,2024-07-14,Returned,Mobile App,Standard
+O00018,C0103,2025-04-01,2025-04-02,Cancelled,Mobile App,Same Day
+O00019,C0372,2024-02-15,2024-02-21,Cancelled,In-store,Express
+O00020,C0134,2024-09-26,2024-10-03,Delivered,Mobile App,Standard
+O00021,C0417,2025-03-26,2025-03-31,Cancelled,Mobile App,Express
+O00022,C0133,2025-04-21,2025-04-28,Delivered,Mobile App,Standard
+O00023,C0205,2024-09-26,2024-10-02,Returned,Online,Same Day
+O00024,C0124,2024-08-19,2024-08-23,Delivered,Online,Standard
+O00025,C0392,2024-10-02,2024-10-03,Cancelled,In-store,Express
+O00026,C0385,2025-07-31,2025-08-03,Cancelled,Online,Same Day
+O00027,C0236,2024-03-04,,Delivered,Online,Same Day
+O00028,C0314,2024-06-03,2024-06-09,Delivered,Online,Express
+O00029,C0370,2025-12-14,2025-12-18,Delivered,Mobile App,Express
+O00030,C0440,2025-11-14,2025-11-15,Cancelled,In-store,Standard
+O00031,C0231,2024-04-09,2024-04-15,Returned,In-store,Express
+O00032,C0262,2024-03-28,2024-04-05,Shipped,Online,Express
+O00033,C0083,2025-11-15,2025-11-19,Delivered,In-store,Express
+O00034,C0438,2024-12-18,2024-12-21,Delivered,Mobile App,Standard
+O00035,C0135,2025-07-08,2025-07-11,Cancelled,Online,Same Day
+O00036,C0183,2025-02-27,2025-03-07,Delivered,In-store,Same Day
+O00037,C0328,2025-08-26,2025-08-31,Cancelled,In-store,Express
+O00038,C0006,2024-08-20,2024-08-23,Delivered,In-store,Express
+O00039,C0224,2025-07-20,2025-07-24,Shipped,Online,Same Day
+O00040,C0097,2024-03-03,2024-03-06,Delivered,Online,Express
+O00041,C0010,2025-01-31,2025-02-01,Delivered,Mobile App,Standard
+O00042,C0253,2025-06-19,2025-06-25,Delivered,In-store,Express
+O00043,C0425,2025-03-04,2025-03-06,Delivered,Mobile App,Standard
+O00044,C0373,2025-07-02,2025-07-04,Delivered,In-store,Express
+O00045,C0306,2025-12-04,2025-12-10,Delivered,Online,Standard
+O00046,C0406,2025-05-01,2025-05-04,Delivered,In-store,Standard
+O00047,C0021,2025-08-09,2025-08-17,Shipped,Mobile App,Express
+O00048,C0152,2024-08-29,2024-09-04,Delivered,In-store,Standard
+O00049,C0079,2025-05-02,2025-05-07,Cancelled,In-store,Express
+O00050,C0249,2024-11-02,2024-11-04,Delivered,Online,Same Day
+O00051,C0427,2024-03-21,2024-03-29,Delivered,Mobile App,Standard
+O00052,C0050,2025-02-08,2025-02-12,Delivered,Mobile App,Express
+O00053,C0393,2024-02-05,2024-02-11,Returned,Mobile App,Express
+O00054,C0166,2025-05-29,2025-06-02,Cancelled,Mobile App,Same Day
+O00055,C0230,2025-08-07,2025-08-08,Shipped,Mobile App,Standard
+O00056,C0471,2025-06-13,2025-06-16,Cancelled,Online,Standard
+O00057,C0205,2025-08-08,2025-08-12,Cancelled,Mobile App,Standard
+O00058,C0154,2025-11-24,2025-12-01,Delivered,Online,Standard
+O00059,C0290,2025-09-27,2025-10-03,Delivered,Mobile App,Same Day
+O00060,C0149,2024-05-30,2024-06-02,Shipped,Online,Express
+O00061,C0257,2024-05-03,2024-05-06,Shipped,Online,Express
+O00062,C0125,2025-04-04,2025-04-09,Delivered,In-store,Express
+O00063,C0013,2024-06-26,2024-06-29,Delivered,In-store,Same Day
+O00064,C0412,2024-06-20,2024-06-25,Delivered,In-store,Express
+O00065,C0319,2024-08-04,2024-08-07,Returned,Mobile App,Same Day
+O00066,C0484,2024-07-16,2024-07-18,Delivered,In-store,Same Day
+O00067,C0249,2024-05-09,2024-05-11,Cancelled,Online,Standard
+O00068,C0010,2024-02-13,2024-02-19,Delivered,In-store,Same Day
+O00069,C0202,2025-03-09,2025-03-12,Returned,Online,Same Day
+O00070,C0278,2024-03-21,2024-03-25,Returned,Online,Express
+O00071,C0016,2025-11-30,2025-12-07,Delivered,In-store,Express
+O00072,C0119,2025-03-21,2025-03-22,Returned,In-store,Standard
+O00073,C0114,2024-07-25,2024-07-29,Returned,Online,Standard
+O00074,C0293,2025-10-04,2025-10-05,Cancelled,Mobile App,Standard
+O00075,C0493,2024-05-31,2024-06-04,Delivered,In-store,Express
+O00076,C0300,2025-09-01,2025-09-04,Returned,In-store,Express
+O00077,C0362,2024-09-21,2024-09-27,Shipped,Online,Same Day
+O00078,C0092,2024-11-23,2024-11-24,Returned,In-store,Express
+O00079,C0452,2024-03-09,2024-03-13,Shipped,Online,Same Day
+O00080,C0095,2024-03-30,2024-03-31,Delivered,Mobile App,Express
+O00081,C0045,2025-02-01,2025-02-03,Delivered,In-store,Standard
+O00082,C0384,2025-07-23,2025-07-29,Cancelled,Online,Standard
+O00083,C0356,2025-02-10,2025-02-16,Delivered,Mobile App,Express
+O00084,C0353,2025-07-19,2025-07-24,Cancelled,In-store,Same Day
+O00085,C0267,2024-11-29,2024-12-07,Returned,In-store,Standard
+O00086,C0180,2024-10-09,2024-10-13,Cancelled,Online,Same Day
+O00087,C0260,2025-06-16,2025-06-22,Cancelled,Online,Standard
+O00088,C0427,2025-04-14,2025-04-22,Delivered,In-store,Standard
+O00089,C0154,2024-01-13,2024-01-19,Cancelled,Mobile App,Same Day
+O00090,C0170,2025-12-18,2025-12-20,Delivered,Online,Express
+O00091,C0060,2025-09-30,2025-10-06,Delivered,Mobile App,Standard
+O00092,C0399,2025-08-24,2025-08-26,Delivered,In-store,Same Day
+O00093,C0074,2025-06-19,2025-06-22,Delivered,Online,Same Day
+O00094,C0023,2025-03-05,2025-03-07,Returned,In-store,Express
+O00095,C0147,2024-04-25,,Delivered,In-store,Same Day
+O00096,C0180,2025-02-28,2025-03-06,Cancelled,In-store,Standard
+O00097,C0026,2024-06-02,2024-06-03,Delivered,In-store, same day 
+O00098,C0457,2024-05-31,2024-06-08,Cancelled,Mobile App,Express
+O00099,C0417,2025-08-03,2025-08-11,Returned,Online,Express
+O00100,C0250,2025-08-25,2025-08-27,Delivered,In-store,Standard
+O00101,C0333,2025-08-19,2025-08-24,Delivered,Mobile App,Express
+O00102,C0223,2024-04-12,,Cancelled,Mobile App,Same Day
+O00103,C0294,2024-04-18,2024-04-20,Shipped,Mobile App,Same Day
+O00104,C0047,2025-07-30,2025-08-02,Delivered,Mobile App,Same Day
+O00105,C0296,2024-04-13,2024-04-17,Shipped,Online,Same Day
+O00106,C0032,2024-10-19,2024-10-20,Delivered,Online,Same Day
+O00107,C0340,2025-07-02,2025-07-10,Delivered,Online,Standard
+O00108,C0070,2024-12-18,2024-12-21,Delivered,Mobile App,Express
+O00109,C0434,2025-02-24,2025-02-28,Returned,Mobile App,Same Day
+O00110,C0375,2024-09-27,2024-10-02,Cancelled,In-store, same day 
+O00111,C0126,2025-01-27,2025-01-29,Shipped,Mobile App,Same Day
+O00112,C0181,2025-11-01,2025-11-06,Delivered,Online,Standard
+O00113,C0259,2025-05-12,2025-05-17,Delivered,In-store,Standard
+O00114,C0134,2025-08-08,2025-08-12,Returned,In-store,Standard
+O00115,C0226,2025-09-15,2025-09-18,Returned,Online,Same Day
+O00116,C0075,2025-04-29,2025-05-06,Cancelled,Online,Express
+O00117,C0440,2024-02-08,2024-02-14,Delivered,In-store,Express
+O00118,C0302,2024-06-25,2024-07-01,Delivered,Mobile App,Same Day
+O00119,C0372,2024-10-09,2024-10-14,Delivered,Online,Standard
+O00120,C0327,2025-02-16,2025-02-18,Delivered,Online,Same Day
+O00121,C0480,2024-05-27,2024-06-04,Delivered,In-store,Express
+O00122,C0252,2025-09-25,2025-10-02,Delivered,Online,Same Day
+O00123,C0129,2025-09-15,2025-09-16,Shipped,In-store,Standard
+O00124,C0464,2025-11-28,2025-11-29,Shipped,Mobile App,Same Day
+O00125,C0350,2025-12-11,2025-12-18,Delivered,Online,Same Day
+O00126,C0091,2025-02-15,2025-02-16,Cancelled,In-store,Same Day
+O00127,C0184,2024-02-09,2024-02-11,Shipped,Mobile App,Express
+O00128,C0406,2025-02-09,2025-02-14,Cancelled,In-store,Same Day
+O00129,C0268,2024-12-05,2024-12-08,Shipped,Mobile App,Same Day
+O00130,C0008,2025-12-08,2025-12-09,Delivered,In-store,Standard
+O00131,C0500,2024-08-31,2024-09-03,Returned, in-store ,Standard
+O00132,C0085,2024-02-20,2024-02-24,Shipped,Mobile App,Standard
+O00133,C0004,2025-05-01,2025-05-03,Delivered,Mobile App,Same Day
+O00134,C0090,2024-10-02,2024-10-03,Cancelled,Mobile App,Standard
+O00135,C0049,2025-01-16,2025-01-22,Cancelled,Mobile App,Same Day
+O00136,C0028,2024-01-21,2024-01-23,Delivered,Online,Same Day
+O00137,C0027,2024-12-11,2024-12-14,Cancelled,Online,Standard
+O00138,C0118,2024-11-06,2024-11-12,Delivered,Online,Standard
+O00139,C0075,2024-11-14,2024-11-22,Delivered,Online,Express
+O00140,C0057,2024-10-14,2024-10-22,Shipped,In-store,Standard
+O00141,C0439,2025-05-18,2025-05-26,Cancelled,Online,Same Day
+O00142,C0457,2025-12-13,2025-12-16,Cancelled,Mobile App,Standard
+O00143,C0232,2025-12-02,2025-12-06,Shipped,Online,Same Day
+O00144,C0152,2024-04-10,2024-04-12,Delivered,Online,Express
+O00145,C0447,2024-08-21,2024-08-29,Delivered,Mobile App,Same Day
+O00146,C0386,2024-05-17,2024-05-21,Delivered,Mobile App,Standard
+O00147,C0332,2024-11-03,2024-11-05,Cancelled,Mobile App,Same Day
+O00148,C0245,2025-03-29,2025-04-02,Returned,Mobile App,Standard
+O00149,C0232,2024-11-24,2024-11-30,Cancelled,Mobile App,Same Day
+O00150,C0042,2024-10-02,2024-10-05,Shipped,In-store,Standard
+O00151,C0448,2025-03-02,2025-03-03,Delivered,In-store,Express
+O00152,C0267,2025-09-11,2025-09-17,Returned,In-store,Same Day
+O00153,C0248,2025-10-23,2025-10-28,Delivered,Online,Standard
+O00154,C0060,2024-04-01,2024-04-07,Delivered,Mobile App,Standard
+O00155,C0013,2024-07-11,2024-07-19,Shipped,Online,Express
+O00156,C0410,2025-03-28,2025-04-05,Cancelled,In-store,Same Day
+O00157,C0072,2024-08-04,2024-08-06,Returned,In-store,Standard
+O00158,C0347,2025-02-20,2025-02-22,Returned,Mobile App,Express
+O00159,C0191,2025-05-11,2025-05-16,Delivered,In-store,Express
+O00160,C0213,2025-06-12,2025-06-14,Delivered,Online,Standard
+O00161,C0237,2025-01-17,2025-01-20,Returned,Online,Standard
+O00162,C0092,2024-02-27,2024-03-02,Shipped,Online,Standard
+O00163,C0499,2025-06-11,2025-06-13,Returned,In-store,Same Day
+O00164,C0185,2024-06-11,2024-06-17,Shipped,Online,Express
+O00165,C0447,2024-03-08,2024-03-13,Delivered,In-store,Same Day
+O00166,C0467,2024-11-14,2024-11-16,Delivered,Online,Standard
+O00167,C0470,2025-12-27,2025-12-29,Delivered,Online,Standard
+O00168,C0158,2025-06-02,2025-06-06,Delivered,Online,Standard
+O00169,C0006,2025-02-17,2025-02-19,Delivered,Mobile App,Standard
+O00170,C0438,2024-05-18,2024-05-22,Cancelled,Mobile App,Same Day
+O00171,C0271,2025-06-20,2025-06-24,Delivered,In-store,Standard
+O00172,C0302,2025-08-05,2025-08-13,Delivered,Mobile App,Standard
+O00173,C0267,2024-01-30,2024-02-07,Delivered,In-store,Same Day
+O00174,C0431,2024-06-26,2024-06-30,Shipped,Mobile App,Express
+O00175,C0225,2024-07-16,2024-07-18,Cancelled,Online,Standard
+O00176,C0433,2024-07-24,2024-07-26,Shipped,Online, express 
+O00177,C0262,2024-02-29,2024-03-03,Delivered,In-store,Standard
+O00178,C0028,2024-09-12,,Delivered,Mobile App,Standard
+O00179,C0104,2024-02-03,2024-02-11,Delivered,In-store,Same Day
+O00180,C0085,2025-04-12,2025-04-19,Shipped,Online,Express
+O00181,C0201,2024-02-21,2024-02-29,Delivered,Mobile App,Express
+O00182,C0321,2025-01-04,2025-01-11,Delivered,Online,Express
+O00183,C0059,2025-12-22,2025-12-25,Delivered,Online,Same Day
+O00184,C0194,2024-07-22,2024-07-29,Cancelled,In-store,Same Day
+O00185,C0346,2024-10-07,2024-10-13,Delivered,In-store,Same Day
+O00186,C0025,2025-01-12,2025-01-19,Delivered,Online,Same Day
+O00187,C0272,2025-04-20,2025-04-27,Shipped,Online,Express
+O00188,C0103,2025-06-01,2025-06-08,Shipped,In-store,Same Day
+O00189,C0138,2025-02-10,2025-02-17,Returned,Mobile App,Same Day
+O00190,C0441,2025-10-12,2025-10-16,Delivered,In-store,Express
+O00191,C0159,2024-05-06,2024-05-14,Shipped,Mobile App,Express
+O00192,C0401,2025-11-28,2025-11-29,Delivered,Online,Express
+O00193,C0425,2024-02-01,2024-02-06,Cancelled,In-store,Standard
+O00194,C0200,2024-09-04,2024-09-08,Returned,In-store,Standard
+O00195,C0486,2025-01-16,2025-01-22,Delivered,Mobile App,Express
+O00196,C0197,2025-05-15,2025-05-21,Delivered,Mobile App,Standard
+O00197,C0456,2025-08-31,2025-09-08,Delivered,Mobile App,Express
+O00198,C0309,2025-04-01,2025-04-07,Returned,In-store,Same Day
+O00199,C0322,2024-06-30,2024-07-06,Delivered,Mobile App,Standard
+O00200,C0352,2025-04-30,2025-05-06,Shipped,In-store,Express
+O00201,C0094,2025-08-23,2025-08-30,Shipped,Mobile App,Standard
+O00202,C0499,2025-07-18,2025-07-22,Shipped,In-store,Same Day
+O00203,C0485,2024-12-24,2024-12-26,Cancelled,Online,Same Day
+O00204,C0254,2024-12-18,2024-12-21,Shipped,In-store,Standard
+O00205,C0149,2024-06-16,2024-06-20,Delivered,Mobile App,Express
+O00206,C0366,2024-09-21,2024-09-28,Shipped,Mobile App,Same Day
+O00207,C0003,2025-12-06,2025-12-13,Delivered,In-store,Express
+O00208,C0364,2024-04-02,2024-04-09,Cancelled,Online,Express
+O00209,C0256,2024-10-18,2024-10-24,Delivered,In-store,Express
+O00210,C0019,2024-01-29,2024-02-03,Shipped,Online,Same Day
+O00211,C0048,2025-01-30,2025-02-04,Delivered,Online,Standard
+O00212,C0347,2024-02-20,2024-02-26,Delivered,Online,Express
+O00213,C0042,2024-06-15,2024-06-23,Shipped,In-store,Same Day
+O00214,C0109,2025-08-08,2025-08-13,Delivered,In-store,Standard
+O00215,C0395,2024-08-07,2024-08-09,Shipped,Online,Standard
+O00216,C0377,2024-08-14,2024-08-17,Delivered,In-store,Same Day
+O00217,C0308,2025-10-24,2025-10-26,Shipped,In-store,Express
+O00218,C0332,2024-08-18,2024-08-21,Returned,In-store,Same Day
+O00219,C0268,2025-11-24,2025-11-29,Shipped,Mobile App,Standard
+O00220,C0238,2024-07-30,2024-08-04,Returned,In-store,Express
+O00221,C0043,2024-10-02,2024-10-07,Shipped,In-store,Same Day
+O00222,C0223,2025-10-29,2025-10-30,Cancelled,Online,Express
+O00223,C0245,2025-02-23,2025-03-02,Shipped,Mobile App,Same Day
+O00224,C0418,2025-06-09,2025-06-13,Delivered,Online,Standard
+O00225,C0379,2024-01-21,2024-01-29,Returned,In-store,Express
+O00226,C0323,2025-11-29,2025-12-06,Returned,In-store,Express
+O00227,C0217,2024-01-10,2024-01-16,Cancelled,Mobile App,Standard
+O00228,C0358,2025-04-30,2025-05-01,Shipped,Online,Express
+O00229,C0472,2024-05-15,2024-05-23,Cancelled,Online,Express
+O00230,C0045,2025-10-24,2025-11-01,Returned,Online,Standard
+O00231,C0347,2024-06-26,2024-06-29,Delivered,Mobile App,Standard
+O00232,C0175,2025-09-07,2025-09-08,Delivered,Mobile App,Express
+O00233,C0313,2024-01-09,2024-01-10,Delivered,Mobile App,Standard
+O00234,C0051,2024-08-17,2024-08-23,Delivered,In-store,Standard
+O00235,C0088,2024-09-15,2024-09-20,Delivered,In-store,Same Day
+O00236,C0227,2025-09-14,2025-09-15,Delivered,Mobile App,Same Day
+O00237,C0324,2024-11-08,2024-11-13,Returned,In-store,Express
+O00238,C0227,2025-12-30,2026-01-05,Returned,Mobile App,Express
+O00239,C0283,2025-12-27,2026-01-02,Delivered,Mobile App,Standard
+O00240,C0057,2025-10-20,2025-10-21,Returned,In-store,Express
+O00241,C0402,2024-10-08,2024-10-11,Returned,Mobile App,Express
+O00242,C0218,2025-03-09,2025-03-17,Delivered,Online, express 
+O00243,C0300,2025-01-20,2025-01-27,Shipped,In-store,Same Day
+O00244,C0234,2024-12-23,2024-12-24,Shipped,Mobile App,Standard
+O00245,C0157,2025-04-15,2025-04-20,Delivered,In-store,Express
+O00246,C0420,2024-09-15,2024-09-23,Returned,Online,Standard
+O00247,C0342,2024-08-11,2024-08-14,Shipped,Mobile App,Express
+O00248,C0174,2025-04-22,2025-04-23,Cancelled,Mobile App,Express
+O00249,C0288,2024-11-05,2024-11-07,Returned, mobile app ,Same Day
+O00250,C0338,2025-11-24,2025-11-27,Cancelled,Online,Express
+O00251,C0311,2025-06-17,2025-06-24,Delivered,Mobile App,Standard
+O00252,C0094,2025-09-30,2025-10-02,Delivered,Online,Express
+O00253,C0483,2025-02-10,2025-02-11,Delivered,Online, standard 
+O00254,C0138,2025-08-21,2025-08-23,Cancelled,Online,Same Day
+O00255,C0257,2024-04-14,2024-04-17,Delivered,In-store,Same Day
+O00256,C0430,2024-01-08,2024-01-15,Returned,In-store,Same Day
+O00257,C0372,2025-06-07,2025-06-12,Cancelled,In-store,Standard
+O00258,C0165,2025-11-09,2025-11-13,Delivered,In-store,Same Day
+O00259,C0276,2025-01-18,2025-01-20,Delivered,Mobile App,Standard
+O00260,C0349,2025-07-28,2025-08-03,Returned,Online,Standard
+O00261,C0292,2025-10-24,2025-11-01,Cancelled,Online,Same Day
+O00262,C0290,2025-08-31,2025-09-02,Delivered,Mobile App,Standard
+O00263,C0348,2025-09-15,2025-09-20,Delivered,Mobile App,Same Day
+O00264,C0023,2024-10-16,2024-10-20,Returned,Online,Express
+O00265,C0160,2024-11-01,2024-11-03,Delivered,Online,Express
+O00266,C0318,2025-12-01,2025-12-03,Shipped,Mobile App,Express
+O00267,C0401,2024-04-20,2024-04-21,Delivered,In-store,Standard
+O00268,C0386,2025-05-08,2025-05-12,Shipped,Mobile App,Same Day
+O00269,C0174,2024-03-06,2024-03-07,Returned,In-store,Same Day
+O00270,C0216,2024-12-10,2024-12-18,Shipped,Online,Standard
+O00271,C0160,2024-10-10,2024-10-13,Cancelled,Online,Express
+O00272,C0075,2025-10-17,2025-10-21,Delivered,Mobile App,Same Day
+O00273,C0175,2024-11-28,2024-12-06,Delivered,Mobile App,Same Day
+O00274,C0002,2024-10-10,2024-10-14,Returned,Mobile App,Standard
+O00275,C0149,2024-09-24,2024-09-28,Shipped,Mobile App,Same Day
+O00276,C0092,2025-11-02,2025-11-03,Delivered,Online,Express
+O00277,C0157,2025-12-29,2026-01-02,Shipped,In-store,Express
+O00278,C0099,2025-10-29,2025-11-05,Cancelled,Mobile App,Express
+O00279,C0151,2024-11-01,2024-11-07,Delivered,Online,Standard
+O00280,C0331,2024-07-11,2024-07-17,Cancelled,In-store,Same Day
+O00281,C0206,2024-06-02,2024-06-03,Returned,Online,Standard
+O00282,C0069,2025-06-13,2025-06-18,Delivered,In-store,Same Day
+O00283,C0013,2024-09-03,2024-09-11,Delivered,Online,Express
+O00284,C0475,2024-02-28,2024-03-01,Delivered,Online,Standard
+O00285,C0386,2025-09-06,2025-09-11,Returned,Online,Express
+O00286,C0265,2025-02-17,2025-02-25,Cancelled,Mobile App,Express
+O00287,C0437,2025-11-07,2025-11-08,Cancelled,In-store,Standard
+O00288,C0174,2024-11-23,2024-11-30,Delivered,In-store,Same Day
+O00289,C0105,2025-11-28,2025-11-30,Shipped,Mobile App,Express
+O00290,C0054,2024-05-23,2024-05-26,Returned,Online,Same Day
+O00291,C0057,2024-01-27,2024-02-03,Delivered,In-store,Same Day
+O00292,C0341,2025-11-02,2025-11-05,Shipped,Mobile App,Same Day
+O00293,C0270,2025-05-24,2025-06-01,Delivered,In-store,Express
+O00294,C0365,2024-10-29,2024-11-05,Delivered,Mobile App,Standard
+O00295,C0081,2024-09-22,2024-09-27,Delivered,Mobile App,Standard
+O00296,C0085,2025-03-04,2025-03-08,Delivered,Mobile App,Standard
+O00297,C0470,2025-02-18,2025-02-24,Delivered, mobile app ,Same Day
+O00298,C0091,2025-02-01,2025-02-03,Delivered,Mobile App,Same Day
+O00299,C0025,2024-02-06,2024-02-08,Returned,In-store,Same Day
+O00300,C0343,2025-08-20,2025-08-24,Delivered,Online,Same Day
+O00301,C0479,2025-12-26,2026-01-02,Cancelled,In-store,Standard
+O00302,C0206,2025-08-08,2025-08-14,Returned,Online,Express
+O00303,C0256,2024-07-13,2024-07-16,Delivered,In-store,Standard
+O00304,C0342,2024-12-17,2024-12-19,Shipped,In-store,Standard
+O00305,C0318,2024-08-15,2024-08-16,Delivered,Online,Express
+O00306,C0148,2025-12-03,2025-12-07,Delivered,Mobile App,Express
+O00307,C0323,2025-07-01,2025-07-03,Delivered,In-store,Standard
+O00308,C0041,2025-10-15,2025-10-23,Shipped,In-store,Standard
+O00309,C0140,2025-05-02,2025-05-04,Shipped,In-store,Express
+O00310,C0284,2025-11-18,2025-11-21,Returned,In-store,Express
+O00311,C0482,2025-01-02,2025-01-08,Shipped,In-store,Express
+O00312,C0395,2025-06-03,2025-06-09,Returned,Mobile App,Same Day
+O00313,C0076,2024-11-03,2024-11-07,Delivered,Mobile App,Same Day
+O00314,C0085,2024-06-23,2024-06-28,Shipped,Mobile App,Express
+O00315,C0358,2025-11-04,2025-11-05,Delivered,Online,Express
+O00316,C0088,2025-07-25,2025-07-31,Delivered,Online,Same Day
+O00317,C0099,2024-07-04,2024-07-11,Delivered,In-store,Same Day
+O00318,C0176,2024-10-27,2024-10-31,Delivered,In-store,Express
+O00319,C0268,2024-04-09,2024-04-16,Delivered,Mobile App,Same Day
+O00320,C0341,2025-04-27,2025-05-04,Shipped,Mobile App,Standard
+O00321,C0487,2024-05-11,2024-05-15,Returned,In-store,Express
+O00322,C0179,2024-09-21,2024-09-29,Shipped,Mobile App,Same Day
+O00323,C0446,2025-07-26,2025-07-27,Cancelled,Online,Express
+O00324,C0448,2024-07-06,2024-07-09,Shipped,In-store,Standard
+O00325,C0369,2025-11-27,2025-12-05,Delivered,Mobile App,Standard
+O00326,C0194,2024-12-09,2024-12-16,Returned,Mobile App,Same Day
+O00327,C0275,2025-11-01,2025-11-08,Delivered,In-store,Express
+O00328,C0256,2024-04-01,2024-04-09,Returned,Online,Same Day
+O00329,C0425,2024-08-15,2024-08-23,Delivered,In-store,Same Day
+O00330,C0281,2024-12-29,2025-01-04,Shipped,In-store,Same Day
+O00331,C0386,2024-08-16,2024-08-17,Cancelled,Mobile App,Express
+O00332,C0101,2024-11-10,2024-11-11,Returned,In-store,Same Day
+O00333,C0092,2025-03-06,2025-03-08,Delivered,Mobile App,Same Day
+O00334,C0489,2024-12-05,2024-12-12,Delivered,Mobile App,Same Day
+O00335,C0062,2025-01-15,2025-01-17,Delivered,Online,Express
+O00336,C0331,2024-09-23,2024-09-30,Returned,In-store,Same Day
+O00337,C0251,2025-08-22,2025-08-24,Delivered,Online,Same Day
+O00338,C0063,2024-10-28,2024-10-31,Delivered,Mobile App,Standard
+O00339,C0484,2025-04-19,2025-04-20,Returned,Online,Express
+O00340,C0276,2024-04-30,2024-05-04,Cancelled,Mobile App,Standard
+O00341,C0073,2025-04-26,2025-04-30,Delivered,Online,Same Day
+O00342,C0333,2024-02-24,2024-03-02,Delivered,In-store,Standard
+O00343,C0289,2025-10-11,2025-10-14,Returned,In-store,Standard
+O00344,C0399,2025-08-20,2025-08-23,Delivered,Online,Express
+O00345,C0373,2025-08-17,2025-08-25,Delivered,Online,Same Day
+O00346,C0380,2025-09-27,2025-10-04,Returned, in-store ,Same Day
+O00347,C0399,2024-03-13,2024-03-20,Delivered,Mobile App,Express
+O00348,C0440,2025-04-28,2025-05-03,Delivered,In-store,Express
+O00349,C0044,2024-07-18,2024-07-23,Returned,Mobile App,Express
+O00350,C0064,2025-05-27,2025-05-28,Shipped,Mobile App,Standard
+O00351,C0379,2024-05-02,2024-05-03,Returned,Mobile App,Express
+O00352,C0088,2025-11-28,2025-11-30,Delivered,In-store,Same Day
+O00353,C0292,2025-01-25,2025-01-29,Shipped,In-store,Same Day
+O00354,C0182,2025-06-26,2025-06-27,Delivered,In-store,Same Day
+O00355,C0468,2024-11-01,2024-11-02,Shipped,Online,Same Day
+O00356,C0337,2025-02-27,2025-03-02,Shipped,Online,Express
+O00357,C0492,2024-02-25,2024-03-01,Returned,Online,Express
+O00358,C0007,2024-06-03,2024-06-07,Returned,Online,Same Day
+O00359,C0128,2024-05-20,2024-05-22,Delivered,In-store,Same Day
+O00360,C0438,2024-07-24,2024-07-27,Cancelled,Online,Standard
+O00361,C0010,2024-12-16,2024-12-20,Cancelled,Online,Standard
+O00362,C0219,2025-02-23,2025-02-24,Returned,In-store,Standard
+O00363,C0221,2025-08-06,2025-08-11,Delivered,In-store,Express
+O00364,C0142,2025-04-13,2025-04-20,Delivered,Online,Standard
+O00365,C0229,2024-05-26,2024-05-28,Delivered,Mobile App,Same Day
+O00366,C0389,2024-11-19,2024-11-25,Cancelled,In-store,Express
+O00367,C0215,2024-07-03,2024-07-04,Cancelled,Online,Same Day
+O00368,C0418,2024-03-23,2024-03-31,Shipped,Mobile App,Same Day
+O00369,C0311,2025-05-14,2025-05-18,Delivered, online ,Standard
+O00370,C0113,2024-12-06,2024-12-11,Delivered,Mobile App,Standard
+O00371,C0405,2025-10-08,2025-10-12,Delivered,Online,Same Day
+O00372,C0362,2024-06-30,2024-07-05,Cancelled,Mobile App,Standard
+O00373,C0498,2024-11-16,2024-11-18,Delivered,Mobile App,Same Day
+O00374,C0374,2025-10-11,2025-10-18,Returned,In-store,Standard
+O00375,C0036,2024-02-29,2024-03-02,Delivered,In-store,Standard
+O00376,C0138,2024-01-05,2024-01-06,Delivered,Online,Standard
+O00377,C0137,2025-04-07,2025-04-09,Returned,Online,Standard
+O00378,C0219,2024-10-07,2024-10-10,Shipped,In-store,Same Day
+O00379,C0040,2024-08-02,2024-08-08,Cancelled,Online,Express
+O00380,C0092,2024-06-21,2024-06-27,Shipped,Mobile App,Standard
+O00381,C0404,2025-08-13,2025-08-16,Delivered,Mobile App,Standard
+O00382,C0066,2024-06-11,2024-06-18,Delivered,In-store,Express
+O00383,C0421,2025-05-16,2025-05-23,Delivered,Online,Same Day
+O00384,C0236,2024-03-31,2024-04-07,Delivered,Online,Standard
+O00385,C0218,2024-05-12,2024-05-13,Delivered,Mobile App,Standard
+O00386,C0292,2025-09-21,2025-09-24,Shipped,Online,Express
+O00387,C0147,2025-03-20,2025-03-23,Delivered,Online,Same Day
+O00388,C0449,2025-10-10,2025-10-15,Shipped,Mobile App,Same Day
+O00389,C0113,2025-03-15,2025-03-18,Shipped,Mobile App,Same Day
+O00390,C0424,2025-02-17,2025-02-20,Shipped,Online,Express
+O00391,C0388,2025-03-15,2025-03-19,Delivered,Mobile App,Standard
+O00392,C0405,2025-05-03,2025-05-04,Shipped,Online,Express
+O00393,C0162,2025-01-27,2025-02-02,Shipped,Online,Same Day
+O00394,C0013,2024-01-05,2024-01-12,Cancelled,In-store,Same Day
+O00395,C0350,2024-02-08,2024-02-10,Shipped,Mobile App,Standard
+O00396,C0230,2025-06-30,2025-07-06,Delivered,In-store,Express
+O00397,C0159,2024-07-23,2024-07-25,Cancelled,In-store,Standard
+O00398,C0364,2025-01-17,2025-01-22,Shipped,In-store,Express
+O00399,C0192,2024-01-15,2024-01-22,Delivered,Mobile App,Express
+O00400,C0438,2024-11-25,2024-11-29,Delivered,In-store,Express
+O00401,C0375,2025-06-27,2025-07-04,Delivered,In-store,Standard
+O00402,C0075,2024-07-14,2024-07-18,Returned,In-store,Same Day
+O00403,C0445,2024-01-19,2024-01-26,Delivered,In-store,Express
+O00404,C0269,2025-11-23,2025-11-28,Delivered,Online,Standard
+O00405,C0275,2024-01-05,2024-01-08,Returned,Mobile App,Express
+O00406,C0460,2025-10-03,2025-10-06,Shipped,In-store,Express
+O00407,C0483,2024-09-11,2024-09-19,Delivered,Mobile App,Same Day
+O00408,C0111,2024-08-19,2024-08-23,Delivered,Online,Same Day
+O00409,C0333,2025-12-11,2025-12-18,Shipped,In-store,Express
+O00410,C0278,2024-12-18,2024-12-25,Shipped,In-store,Same Day
+O00411,C0325,2024-11-15,2024-11-16,Shipped,Mobile App,Express
+O00412,C0004,2024-05-12,2024-05-16,Delivered,Mobile App,Express
+O00413,C0492,2024-04-15,2024-04-22,Cancelled,Online,Same Day
+O00414,C0207,2025-01-27,2025-01-30,Delivered,In-store,Standard
+O00415,C0322,2025-05-30,2025-06-02,Delivered,In-store,Standard
+O00416,C0013,2025-08-25,2025-08-28,Returned,In-store,Same Day
+O00417,C0479,2024-11-09,2024-11-10,Delivered,Mobile App,Same Day
+O00418,C0048,2024-06-20,2024-06-28,Delivered,In-store,Standard
+O00419,C0093,2024-03-07,2024-03-08,Delivered,Online,Same Day
+O00420,C0380,2024-02-16,2024-02-18,Delivered,Online,Same Day
+O00421,C0059,2024-11-01,2024-11-02,Delivered,In-store,Standard
+O00422,C0334,2024-10-24,2024-11-01,Delivered,Mobile App,Express
+O00423,C0106,2025-04-11,2025-04-19,Returned,In-store,Express
+O00424,C0130,2025-06-16,2025-06-23,Cancelled,In-store,Same Day
+O00425,C0337,2025-09-02,2025-09-08,Delivered,Online,Express
+O00426,C0288,2025-06-20,2025-06-27,Delivered,In-store,Same Day
+O00427,C0331,2024-12-11,2024-12-18,Shipped,In-store,Express
+O00428,C0308,2025-03-20,2025-03-27,Delivered,Online,Same Day
+O00429,C0146,2025-12-04,2025-12-11,Delivered,Online,Same Day
+O00430,C0141,2024-05-17,2024-05-23,Delivered,In-store,Standard
+O00431,C0053,2024-12-16,2024-12-20,Delivered,Online,Standard
+O00432,C0276,2025-05-16,2025-05-17,Delivered,In-store,Standard
+O00433,C0088,2025-01-02,2025-01-10,Delivered,Online,Standard
+O00434,C0500,2024-07-11,2024-07-17,Delivered,Mobile App,Express
+O00435,C0039,2024-06-17,2024-06-18,Shipped,Online,Standard
+O00436,C0390,2025-02-17,2025-02-25,Delivered,Mobile App,Standard
+O00437,C0097,2024-01-20,2024-01-25,Delivered,In-store,Standard
+O00438,C0272,2024-08-21,2024-08-27,Shipped,In-store,Standard
+O00439,C0261,2024-08-17,2024-08-18,Delivered,In-store,Express
+O00440,C0253,2024-05-14,2024-05-21,Cancelled,Online,Same Day
+O00441,C0113,2024-08-04,2024-08-05,Delivered,Online,Same Day
+O00442,C0422,2024-01-23,2024-01-28,Returned,In-store,Standard
+O00443,C0379,2025-08-26,2025-08-30,Delivered,Online,Express
+O00444,C0220,2025-05-31,2025-06-01,Delivered,Online,Express
+O00445,C0127,2024-06-22,2024-06-24,Shipped,Online,Standard
+O00446,C0280,2024-05-06,2024-05-14,Delivered,In-store,Express
+O00447,C0211,2025-01-10,2025-01-13,Delivered,In-store,Express
+O00448,C0046,2025-12-29,2026-01-05,Delivered,Mobile App,Standard
+O00449,C0142,2025-10-28,2025-11-01,Delivered,Online,Same Day
+O00450,C0077,2024-02-08,2024-02-13,Cancelled,Mobile App,Same Day
+O00451,C0233,2025-01-19,2025-01-23,Delivered, in-store ,Same Day
+O00452,C0450,2025-10-17,2025-10-20,Delivered,Online,Same Day
+O00453,C0496,2024-09-18,2024-09-23,Delivered,In-store,Same Day
+O00454,C0044,2025-07-01,2025-07-09,Delivered,Mobile App,Standard
+O00455,C0237,2025-09-30,2025-10-01,Delivered,In-store,Standard
+O00456,C0004,2024-02-19,2024-02-27,Shipped,Online,Standard
+O00457,C0290,2025-08-31,2025-09-06,Shipped,Online,Standard
+O00458,C0070,2024-02-19,2024-02-22,Delivered,In-store,Same Day
+O00459,C0054,2025-11-08,2025-11-09,Shipped,Mobile App,Express
+O00460,C0222,2024-04-20,2024-04-21,Delivered,Online,Standard
+O00461,C0492,2025-10-31,2025-11-08,Cancelled,In-store,Same Day
+O00462,C0146,2024-01-21,2024-01-23,Shipped,Mobile App,Express
+O00463,C0022,2024-02-19,2024-02-22,Delivered,In-store,Same Day
+O00464,C0369,2025-12-07,2025-12-13,Cancelled,In-store,Same Day
+O00465,C0470,2024-04-28,,Returned,In-store,Express
+O00466,C0437,2025-03-02,2025-03-05,Returned,Online,Standard
+O00467,C0473,2025-03-30,2025-03-31,Delivered,Mobile App,Express
+O00468,C0165,2025-01-24,2025-02-01,Delivered,In-store,Standard
+O00469,C0013,2024-05-06,2024-05-08,Returned,Online,Standard
+O00470,C0257,2025-07-14,2025-07-20,Delivered,Mobile App,Same Day
+O00471,C0256,2024-09-15,2024-09-16,Delivered,Mobile App,Same Day
+O00472,C0478,2025-04-30,2025-05-05,Cancelled,In-store,Same Day
+O00473,C0299,2025-12-19,2025-12-24,Shipped,Mobile App,Standard
+O00474,C0105,2024-06-05,2024-06-11,Cancelled,Mobile App,Standard
+O00475,C0178,2024-07-29,2024-08-05,Delivered,Mobile App,Same Day
+O00476,C0156,2025-12-12,2025-12-13,Delivered,Online,Standard
+O00477,C0221,2025-12-03,2025-12-10,Returned,Mobile App,Standard
+O00478,C0302,2025-10-07,2025-10-11,Delivered,In-store,Same Day
+O00479,C0093,2024-01-10,2024-01-11,Delivered,In-store,Express
+O00480,C0279,2024-11-04,2024-11-12,Delivered,Mobile App,Same Day
+O00481,C0041,2025-03-06,2025-03-09,Delivered,Mobile App,Standard
+O00482,C0011,2025-11-08,2025-11-09,Shipped,In-store,Express
+O00483,C0338,2024-04-13,2024-04-14,Shipped,Mobile App,Express
+O00484,C0415,2025-11-09,2025-11-13,Cancelled,Online,Express
+O00485,C0238,2025-06-16,2025-06-21,Shipped,Online,Express
+O00486,C0186,2024-10-03,2024-10-08,Delivered,Mobile App,Same Day
+O00487,C0009,2025-09-29,2025-09-30,Shipped,In-store,Standard
+O00488,C0489,2025-09-12,2025-09-20,Delivered,Online,Express
+O00489,C0022,2025-12-18,2025-12-22,Cancelled,Online,Same Day
+O00490,C0180,2024-05-20,2024-05-22,Delivered,Mobile App,Express
+O00491,C0349,2025-03-04,2025-03-06,Shipped,Mobile App,Express
+O00492,C0083,2024-04-17,2024-04-18,Delivered,In-store,Standard
+O00493,C0194,2025-06-07,2025-06-08,Cancelled,Mobile App,Same Day
+O00494,C0258,2025-09-24,2025-10-01,Cancelled,Mobile App,Same Day
+O00495,C0242,2024-04-30,2024-05-08,Returned,In-store,Express
+O00496,C0041,2024-10-16,2024-10-18,Delivered,In-store,Same Day
+O00497,C0175,2024-04-26,2024-04-28,Delivered,Online,Express
+O00498,C0065,2024-04-18,2024-04-25,Delivered,Online,Same Day
+O00499,C0061,2025-05-24,2025-05-30,Delivered,Mobile App,Same Day
+O00500,C0323,2024-07-22,2024-07-29,Shipped,In-store,Express
+O00501,C0346,2025-09-15,2025-09-23,Returned,In-store,Express
+O00502,C0388,2024-07-23,2024-07-26,Delivered,Online,Same Day
+O00503,C0141,2024-09-26,2024-10-04,Shipped,Online,Standard
+O00504,C0015,2025-06-19,2025-06-20,Cancelled,Mobile App,Same Day
+O00505,C0483,2024-07-25,2024-08-01,Cancelled,Mobile App,Express
+O00506,C0228,2025-01-01,2025-01-09,Shipped,In-store,Standard
+O00507,C0168,2025-12-21,2025-12-27,Delivered,In-store,Express
+O00508,C0362,2025-02-23,2025-03-01,Cancelled,Online,Same Day
+O00509,C0126,2024-10-29,2024-11-05,Delivered,Online,Same Day
+O00510,C0046,2024-06-13,2024-06-17,Cancelled,Online,Express
+O00511,C0107,2024-02-10,2024-02-13,Returned,Online,Express
+O00512,C0201,2025-07-15,2025-07-21,Cancelled,Mobile App,Express
+O00513,C0091,2025-05-23,2025-05-29,Shipped,Mobile App,Standard
+O00514,C0260,2024-07-31,2024-08-07,Delivered,Online,Same Day
+O00515,C0174,2025-12-05,2025-12-06,Returned,In-store,Express
+O00516,C0393,2025-05-07,2025-05-09,Cancelled,Mobile App,Standard
+O00517,C0441,2024-12-04,2024-12-08,Returned,In-store,Standard
+O00518,C0081,2024-08-28,2024-09-02,Delivered,Online,Standard
+O00519,C0040,2024-01-03,2024-01-10,Delivered,Online,Standard
+O00520,C0012,2024-01-14,2024-01-19,Delivered,In-store,Standard
+O00521,C0496,2025-11-18,2025-11-23,Shipped,In-store,Express
+O00522,C0296,2024-04-01,2024-04-08,Delivered,Online,Express
+O00523,C0251,2024-04-23,2024-04-27,Cancelled,Online,Standard
+O00524,C0173,2025-08-10,2025-08-11,Delivered,In-store,Same Day
+O00525,C0218,2025-11-16,2025-11-18,Returned,In-store,Standard
+O00526,C0088,2025-05-20,2025-05-28,Returned,Online,Same Day
+O00527,C0105,2024-06-01,2024-06-07,Cancelled,Mobile App,Same Day
+O00528,C0367,2024-04-02,2024-04-03,Shipped,In-store,Express
+O00529,C0276,2025-06-07,2025-06-13,Shipped,Online,Standard
+O00530,C0189,2024-03-17,2024-03-24,Cancelled,In-store,Same Day
+O00531,C0144,2024-04-13,2024-04-18,Delivered,Mobile App,Standard
+O00532,C0378,2024-09-19,2024-09-27,Cancelled,Online,Standard
+O00533,C0076,2025-10-21,2025-10-24,Delivered,In-store,Standard
+O00534,C0194,2024-08-24,2024-09-01,Shipped,In-store,Express
+O00535,C0251,2025-04-12,2025-04-17,Returned,Mobile App,Standard
+O00536,C0227,2024-10-30,2024-11-03,Delivered,Online,Same Day
+O00537,C0357,2024-09-27,2024-10-02,Returned,In-store,Same Day
+O00538,C0448,2025-04-20,2025-04-22,Returned,Online,Express
+O00539,C0228,2024-02-21,2024-02-22,Returned,In-store,Standard
+O00540,C0429,2024-04-12,2024-04-13,Returned,Online,Standard
+O00541,C0288,2024-06-27,2024-06-29,Delivered,In-store,Express
+O00542,C0096,2024-02-10,2024-02-11,Delivered,Online,Standard
+O00543,C0378,2024-10-24,2024-10-29,Delivered,Online,Express
+O00544,C0226,2025-01-03,2025-01-05,Delivered,In-store,Express
+O00545,C0292,2025-11-24,2025-12-01,Delivered,In-store,Same Day
+O00546,C0017,2024-11-16,2024-11-19,Delivered,In-store,Standard
+O00547,C0172,2025-03-12,2025-03-14,Delivered,Online,Express
+O00548,C0125,2024-04-28,2024-05-04,Delivered,Mobile App,Express
+O00549,C0454,2024-04-07,2024-04-11,Cancelled,Mobile App,Standard
+O00550,C0411,2024-02-16,2024-02-24,Delivered,In-store,Standard
+O00551,C0282,2024-01-10,2024-01-17,Returned,Mobile App,Standard
+O00552,C0380,2024-05-21,2024-05-22,Cancelled,Online,Same Day
+O00553,C0422,2025-11-10,2025-11-17,Delivered,Online,Same Day
+O00554,C0218,2025-10-24,2025-10-29,Delivered,In-store,Express
+O00555,C0007,2024-06-23,2024-06-29,Delivered,Online,Same Day
+O00556,C0400,2024-12-02,2024-12-08,Shipped,Mobile App,Express
+O00557,C0077,2025-01-01,2025-01-07,Delivered,Mobile App,Same Day
+O00558,C0456,2025-03-24,2025-03-30,Cancelled,In-store,Express
+O00559,C0214,2025-09-28,2025-10-06,Delivered,In-store,Express
+O00560,C0044,2024-10-01,2024-10-03,Cancelled,Online,Same Day
+O00561,C0353,2024-04-05,2024-04-09,Cancelled,Mobile App,Same Day
+O00562,C0372,2025-01-16,2025-01-22,Delivered,Mobile App,Same Day
+O00563,C0293,2024-12-16,2024-12-21,Delivered,Mobile App,Same Day
+O00564,C0399,2024-07-06,2024-07-11,Delivered,Mobile App,Same Day
+O00565,C0010,2024-04-26,2024-04-29,Shipped,In-store,Express
+O00566,C0302,2025-02-14,2025-02-20,Shipped,Mobile App,Express
+O00567,C0131,2025-02-13,2025-02-14,Shipped,Mobile App,Same Day
+O00568,C0383,2025-04-12,2025-04-18,Cancelled,In-store,Express
+O00569,C0181,2024-10-05,2024-10-12,Cancelled,In-store,Standard
+O00570,C0486,2025-01-29,2025-01-31,Delivered,In-store,Standard
+O00571,C0143,2025-12-07,2025-12-13,Delivered,Mobile App,Standard
+O00572,C0273,2025-05-04,2025-05-12,Delivered,Mobile App,Standard
+O00573,C0015,2025-03-07,2025-03-11,Cancelled,Online,Same Day
+O00574,C0210,2025-10-26,2025-11-01,Delivered,Mobile App,Standard
+O00575,C0083,2024-06-19,,Shipped,Mobile App,Standard
+O00576,C0296,2024-04-25,2024-05-03,Shipped,Online,Same Day
+O00577,C0350,2024-05-15,2024-05-22,Returned,Mobile App,Express
+O00578,C0205,2025-12-13,2025-12-21,Returned,In-store,Standard
+O00579,C0468,2024-03-01,2024-03-09,Delivered,Online,Express
+O00580,C0388,2024-06-12,2024-06-18,Delivered,In-store,Same Day
+O00581,C0367,2024-04-16,2024-04-21,Delivered,In-store,Same Day
+O00582,C0007,2025-03-02,2025-03-08,Delivered,Mobile App,Same Day
+O00583,C0247,2025-08-27,2025-09-04,Delivered,In-store,Standard
+O00584,C0374,2025-05-09,2025-05-13,Delivered,In-store,Express
+O00585,C0493,2025-08-05,2025-08-07,Cancelled,Online,Express
+O00586,C0440,2025-11-25,2025-11-29,Delivered,Mobile App,Same Day
+O00587,C0300,2025-03-24,2025-04-01,Cancelled,In-store,Standard
+O00588,C0101,2024-07-04,2024-07-06,Shipped,In-store,Standard
+O00589,C0302,2025-09-17,2025-09-25,Returned,Online,Express
+O00590,C0159,2025-01-23,2025-01-31,Returned,Online,Standard
+O00591,C0110,2025-01-02,2025-01-07,Delivered,In-store,Same Day
+O00592,C0265,2025-09-18,2025-09-25,Shipped,Mobile App,Express
+O00593,C0231,2024-01-30,2024-02-06,Delivered,Mobile App,Express
+O00594,C0192,2025-12-01,2025-12-07,Delivered,In-store,Express
+O00595,C0304,2024-05-13,2024-05-14,Shipped,Mobile App,Express
+O00596,C0242,2025-05-09,2025-05-11,Delivered,In-store,Same Day
+O00597,C0072,2025-05-14,2025-05-20,Delivered,In-store,Express
+O00598,C0383,2024-04-25,2024-04-28,Delivered,Online,Same Day
+O00599,C0171,2025-02-25,2025-02-27,Returned,Mobile App,Standard
+O00600,C0393,2025-03-27,2025-04-03,Returned,In-store,Express
+O00601,C0320,2024-02-17,2024-02-18,Shipped,Online,Standard
+O00602,C0458,2024-03-05,2024-03-08,Returned,Online,Standard
+O00603,C0476,2024-09-24,2024-09-28,Delivered,Online,Express
+O00604,C0193,2025-11-01,2025-11-09,Delivered,Mobile App,Same Day
+O00605,C0260,2024-11-17,2024-11-19,Cancelled,Online,Standard
+O00606,C0184,2024-01-13,2024-01-19,Returned,In-store,Standard
+O00607,C0493,2025-12-22,2025-12-28,Delivered,In-store,Express
+O00608,C0415,2025-11-25,2025-12-03,Shipped,Online,Express
+O00609,C0032,2025-06-21,2025-06-25,Cancelled,Mobile App,Same Day
+O00610,C0380,2025-08-13,2025-08-16,Returned,In-store,Standard
+O00611,C0456,2025-08-01,2025-08-02,Shipped,Mobile App,Standard
+O00612,C0496,2024-08-17,2024-08-25,Shipped,In-store,Same Day
+O00613,C0245,2025-11-16,2025-11-20,Shipped,Online,Standard
+O00614,C0128,2024-12-12,2024-12-17,Delivered,Online,Same Day
+O00615,C0339,2025-06-15,2025-06-16,Delivered,Mobile App,Express
+O00616,C0006,2025-06-19,2025-06-27,Cancelled,In-store,Express
+O00617,C0319,2025-12-05,2025-12-13,Delivered,Online,Same Day
+O00618,C0176,2025-12-18,2025-12-23,Cancelled,Online,Express
+O00619,C0065,2025-09-25,2025-09-30,Delivered,In-store,Express
+O00620,C0349,2024-04-07,2024-04-08,Delivered,Online,Same Day
+O00621,C0052,2025-03-19,2025-03-22,Returned,Mobile App,Same Day
+O00622,C0498,2025-11-08,2025-11-16,Shipped,In-store,Express
+O00623,C0473,2024-09-11,2024-09-13,Returned,Online,Express
+O00624,C0494,2025-05-08,2025-05-11,Delivered,In-store,Standard
+O00625,C0396,2024-12-20,2024-12-28,Returned,Online,Same Day
+O00626,C0449,2025-11-10,2025-11-18,Returned,In-store,Standard
+O00627,C0327,2025-11-23,2025-11-28,Delivered,Mobile App,Same Day
+O00628,C0223,2025-10-18,2025-10-23,Returned,Online,Same Day
+O00629,C0418,2025-01-29,2025-01-30,Shipped,In-store,Same Day
+O00630,C0051,2024-06-01,2024-06-08,Delivered,Online,Same Day
+O00631,C0395,2025-07-25,2025-07-31,Cancelled,Mobile App,Express
+O00632,C0163,2025-09-19,2025-09-21,Delivered,Mobile App,Standard
+O00633,C0166,2024-02-25,2024-02-27,Delivered,Online,Same Day
+O00634,C0365,2024-01-12,2024-01-19,Cancelled,In-store,Standard
+O00635,C0292,2025-10-20,2025-10-26,Delivered,Online,Express
+O00636,C0427,2024-06-09,2024-06-13,Returned,Online,Standard
+O00637,C0205,2025-06-01,2025-06-08,Returned,Mobile App,Express
+O00638,C0066,2025-04-25,2025-05-03,Delivered,Mobile App,Express
+O00639,C0295,2025-05-22,2025-05-30,Delivered,Mobile App,Express
+O00640,C0034,2024-06-18,2024-06-23,Returned,Mobile App,Express
+O00641,C0357,2024-03-17,2024-03-22,Returned,In-store,Standard
+O00642,C0308,2025-05-18,2025-05-21,Delivered,Online,Same Day
+O00643,C0160,2024-11-24,2024-11-27,Delivered,Mobile App,Express
+O00644,C0269,2024-09-03,2024-09-04,Delivered,Mobile App,Standard
+O00645,C0289,2024-12-04,2024-12-06,Delivered,Online,Standard
+O00646,C0228,2024-10-11,2024-10-12,Delivered,Mobile App,Standard
+O00647,C0472,2024-02-21,2024-02-29,Delivered,Mobile App,Same Day
+O00648,C0047,2025-06-03,2025-06-09,Returned,Mobile App,Same Day
+O00649,C0288,2024-08-16,2024-08-23,Shipped,In-store,Express
+O00650,C0329,2025-07-17,2025-07-18,Delivered,Mobile App,Standard
+O00651,C0351,2025-10-20,2025-10-23,Shipped,Mobile App,Express
+O00652,C0038,2025-01-22,2025-01-26,Returned,In-store,Standard
+O00653,C0200,2025-02-16,2025-02-22,Delivered,In-store,Standard
+O00654,C0450,2024-08-28,2024-09-02,Returned,In-store,Same Day
+O00655,C0355,2024-03-21,2024-03-22,Shipped,Mobile App,Express
+O00656,C0094,2025-04-15,2025-04-21,Cancelled,Online,Same Day
+O00657,C0134,2025-03-30,2025-04-01,Delivered,In-store, standard 
+O00658,C0058,2025-08-09,2025-08-10,Delivered,In-store,Standard
+O00659,C0074,2025-04-03,2025-04-04,Shipped,Mobile App,Same Day
+O00660,C0180,2024-03-31,2024-04-04,Shipped,Mobile App,Standard
+O00661,C0309,2025-05-25,2025-05-30,Cancelled,Mobile App,Standard
+O00662,C0210,2025-04-02,2025-04-03,Cancelled,Mobile App,Same Day
+O00663,C0351,2024-11-19,2024-11-20,Delivered,In-store,Standard
+O00664,C0038,2024-05-01,2024-05-09,Delivered,Mobile App,Same Day
+O00665,C0461,2025-05-24,2025-06-01,Delivered,Mobile App,Express
+O00666,C0222,2025-10-31,2025-11-03,Delivered,Online,Express
+O00667,C0167,2024-01-19,2024-01-26,Returned,Online,Same Day
+O00668,C0330,2024-04-15,2024-04-19,Delivered,In-store,Standard
+O00669,C0222,2025-02-17,2025-02-25,Delivered,Online,Same Day
+O00670,C0411,2025-02-26,2025-03-01,Delivered,In-store,Express
+O00671,C0477,2024-02-06,2024-02-10,Delivered,Mobile App,Standard
+O00672,C0090,2025-07-24,2025-07-29,Delivered,Online,Same Day
+O00673,C0144,2025-07-16,2025-07-20,Returned,Online,Same Day
+O00674,C0230,2024-01-01,,Delivered,Mobile App,Same Day
+O00675,C0405,2024-04-03,2024-04-07,Returned,Mobile App,Express
+O00676,C0463,2025-09-10,2025-09-18,Delivered,In-store,Standard
+O00677,C0140,2025-09-25,2025-10-03,Returned,Mobile App,Standard
+O00678,C0193,2025-10-14,2025-10-20,Delivered,Mobile App,Express
+O00679,C0468,2024-11-07,2024-11-09,Delivered,Online,Standard
+O00680,C0443,2025-06-04,2025-06-05,Delivered,Mobile App,Standard
+O00681,C0103,2025-07-29,2025-07-31,Returned,Online,Standard
+O00682,C0244,2024-07-30,2024-08-07,Delivered,Mobile App,Same Day
+O00683,C0499,2025-11-01,2025-11-06,Delivered,Online,Same Day
+O00684,C0429,2025-11-18,2025-11-23,Cancelled,Mobile App,Express
+O00685,C0456,2025-04-12,2025-04-17,Returned,In-store,Standard
+O00686,C0382,2024-12-15,2024-12-17,Returned,In-store,Same Day
+O00687,C0161,2025-01-07,2025-01-11,Cancelled,Online,Same Day
+O00688,C0167,2024-02-25,2024-03-04,Shipped,In-store,Express
+O00689,C0205,2024-08-16,2024-08-17,Delivered,In-store,Same Day
+O00690,C0012,2025-04-10,2025-04-17,Shipped,Online,Express
+O00691,C0312,2024-12-05,2024-12-08,Delivered,Online,Same Day
+O00692,C0175,2025-07-27,2025-08-02,Returned,Mobile App,Standard
+O00693,C0175,2025-09-26,2025-10-02,Cancelled,Mobile App,Standard
+O00694,C0313,2025-09-06,2025-09-10,Delivered,In-store,Same Day
+O00695,C0074,2025-04-29,2025-04-30,Delivered,In-store,Standard
+O00696,C0161,2025-11-03,2025-11-07,Cancelled,Mobile App,Standard
+O00697,C0377,2025-01-07,2025-01-12,Delivered,Online,Express
+O00698,C0196,2025-04-08,2025-04-11,Cancelled,Mobile App,Express
+O00699,C0084,2024-04-26,2024-04-29,Cancelled,In-store,Standard
+O00700,C0245,2024-04-09,2024-04-12,Delivered,In-store,Same Day
+O00701,C0029,2025-11-05,2025-11-08,Returned,In-store,Standard
+O00702,C0042,2024-08-15,2024-08-21,Shipped,Online,Express
+O00703,C0123,2024-01-03,2024-01-04,Delivered,Online,Same Day
+O00704,C0388,2024-12-15,2024-12-22,Returned,Online,Same Day
+O00705,C0179,2024-12-29,2024-12-31,Returned,Mobile App,Express
+O00706,C0428,2025-10-10,2025-10-15,Delivered,In-store,Standard
+O00707,C0058,2024-10-25,2024-11-01,Delivered,Online,Same Day
+O00708,C0028,2025-07-14,2025-07-18,Returned,Mobile App,Express
+O00709,C0309,2025-06-18,2025-06-26,Delivered,In-store,Same Day
+O00710,C0196,2025-01-17,2025-01-20,Returned,Online,Standard
+O00711,C0234,2025-12-19,2025-12-21,Delivered,Mobile App,Same Day
+O00712,C0454,2024-04-18,2024-04-23,Cancelled,In-store,Standard
+O00713,C0222,2024-02-16,2024-02-23,Shipped,Online,Standard
+O00714,C0104,2024-06-17,2024-06-18,Delivered,Mobile App,Express
+O00715,C0367,2025-05-19,2025-05-20,Returned,In-store,Express
+O00716,C0075,2024-05-23,2024-05-29,Delivered,In-store,Standard
+O00717,C0171,2025-02-23,2025-03-03,Delivered,In-store,Same Day
+O00718,C0294,2024-04-19,2024-04-23,Delivered,Mobile App,Express
+O00719,C0131,2024-09-17,2024-09-20,Cancelled,Mobile App,Standard
+O00720,C0113,2025-09-17,2025-09-23,Cancelled,Mobile App,Express
+O00721,C0233,2024-07-19,2024-07-23,Delivered,Mobile App,Standard
+O00722,C0156,2024-07-11,2024-07-13,Delivered,Online,Standard
+O00723,C0339,2024-05-03,2024-05-04,Shipped,Mobile App,Same Day
+O00724,C0348,2025-02-06,2025-02-07,Shipped,In-store,Express
+O00725,C0014,2024-08-08,2024-08-09,Shipped,In-store,Standard
+O00726,C0018,2025-04-13,2025-04-18,Delivered,Mobile App,Same Day
+O00727,C0290,2024-07-14,2024-07-15,Shipped,In-store,Same Day
+O00728,C0438,2024-12-12,2024-12-13,Delivered,In-store,Same Day
+O00729,C0023,2024-04-20,2024-04-23,Delivered,Online,Express
+O00730,C0243,2025-02-28,2025-03-05,Delivered,In-store,Same Day
+O00731,C0229,2024-02-17,2024-02-23,Returned,Mobile App,Express
+O00732,C0404,2025-10-10,2025-10-12,Delivered,Mobile App,Same Day
+O00733,C0051,2025-11-19,2025-11-26,Delivered,Mobile App,Same Day
+O00734,C0038,2025-08-25,2025-08-28,Cancelled,Online,Same Day
+O00735,C0344,2024-05-06,2024-05-12,Returned,In-store,Express
+O00736,C0255,2025-04-06,2025-04-13,Delivered,Mobile App,Standard
+O00737,C0310,2025-04-13,2025-04-18,Delivered,In-store,Same Day
+O00738,C0273,2025-11-05,2025-11-07,Cancelled,In-store,Same Day
+O00739,C0098,2025-08-26,2025-08-31,Delivered,Online,Express
+O00740,C0237,2025-05-31,2025-06-03,Cancelled,Online,Same Day
+O00741,C0192,2024-05-17,2024-05-24,Delivered,In-store,Same Day
+O00742,C0479,2025-05-25,2025-05-30,Cancelled,Mobile App,Same Day
+O00743,C0072,2024-01-05,2024-01-07,Delivered,In-store,Standard
+O00744,C0474,2025-06-27,2025-07-04,Returned,Online,Standard
+O00745,C0113,2024-02-19,2024-02-24,Cancelled,Mobile App,Express
+O00746,C0088,2025-07-20,2025-07-24,Shipped,Mobile App,Same Day
+O00747,C0064,2025-03-19,2025-03-23,Delivered,In-store,Standard
+O00748,C0441,2025-08-22,2025-08-29,Cancelled,In-store,Standard
+O00749,C0077,2025-05-09,2025-05-16,Returned,Mobile App,Express
+O00750,C0260,2025-06-04,2025-06-11,Cancelled,In-store,Same Day
+O00751,C0350,2024-06-30,2024-07-03,Shipped,In-store,Standard
+O00752,C0308,2025-12-09,2025-12-10,Shipped,Mobile App,Same Day
+O00753,C0196,2025-08-15,2025-08-23,Delivered,In-store,Same Day
+O00754,C0196,2024-06-26,2024-06-27,Delivered,Online,Standard
+O00755,C0073,2024-05-11,2024-05-16,Shipped,Online,Standard
+O00756,C0459,2024-04-16,2024-04-20,Delivered,Online, standard 
+O00757,C0284,2025-01-31,2025-02-03,Delivered,Online,Same Day
+O00758,C0086,2025-11-04,2025-11-12,Delivered,Online,Standard
+O00759,C0083,2025-09-06,2025-09-07,Returned, online ,Express
+O00760,C0296,2025-09-12,2025-09-19,Returned,In-store,Same Day
+O00761,C0250,2024-11-25,2024-11-26,Delivered,Online,Express
+O00762,C0463,2025-05-31,2025-06-05,Shipped,In-store,Express
+O00763,C0239,2025-01-28,2025-02-04,Shipped,Online,Same Day
+O00764,C0006,2025-03-04,2025-03-07,Delivered,Mobile App,Same Day
+O00765,C0168,2025-09-15,2025-09-21,Delivered,Online,Same Day
+O00766,C0366,2025-12-10,2025-12-15,Shipped,Online,Standard
+O00767,C0215,2024-09-11,2024-09-15,Cancelled,In-store,Standard
+O00768,C0113,2024-10-07,2024-10-10,Shipped,Mobile App,Express
+O00769,C0436,2025-02-11,2025-02-16,Shipped,Mobile App,Same Day
+O00770,C0116,2024-12-17,2024-12-24,Delivered,In-store,Express
+O00771,C0113,2024-10-28,2024-11-05,Delivered,Online,Standard
+O00772,C0475,2025-04-08,2025-04-15,Delivered,In-store,Express
+O00773,C0203,2024-05-16,2024-05-20,Cancelled,In-store,Express
+O00774,C0307,2024-05-21,2024-05-28,Delivered,Online,Standard
+O00775,C0479,2025-02-26,2025-03-01,Returned, online ,Standard
+O00776,C0421,2025-09-08,2025-09-11,Delivered,In-store,Express
+O00777,C0146,2025-12-17,2025-12-19,Delivered,In-store,Same Day
+O00778,C0184,2025-06-08,2025-06-13,Cancelled,In-store,Same Day
+O00779,C0041,2024-11-02,2024-11-04,Delivered,Online,Standard
+O00780,C0108,2025-12-19,2025-12-20,Shipped,In-store,Standard
+O00781,C0069,2025-07-14,2025-07-21,Delivered,Mobile App,Express
+O00782,C0254,2024-11-17,2024-11-21,Delivered,Mobile App,Standard
+O00783,C0171,2025-12-29,2026-01-03,Returned,Mobile App,Express
+O00784,C0209,2025-07-20,2025-07-22,Cancelled,In-store,Express
+O00785,C0464,2025-10-09,2025-10-14,Cancelled,In-store,Express
+O00786,C0114,2024-08-10,2024-08-14,Shipped,In-store,Standard
+O00787,C0274,2024-07-24,2024-07-29,Returned,Online,Standard
+O00788,C0337,2024-08-02,2024-08-07,Delivered,In-store,Standard
+O00789,C0002,2025-10-01,2025-10-03,Delivered,In-store,Standard
+O00790,C0247,2024-10-24,2024-10-29,Returned,Online,Express
+O00791,C0084,2025-12-04,2025-12-10,Delivered,Online,Same Day
+O00792,C0398,2024-12-19,2024-12-23,Shipped,Online,Standard
+O00793,C0019,2025-11-19,2025-11-23,Shipped,Online,Same Day
+O00794,C0432,2024-05-15,2024-05-17,Delivered,Mobile App,Standard
+O00795,C0494,2025-12-28,2026-01-02,Delivered,In-store,Standard
+O00796,C0168,2025-10-27,2025-10-29,Delivered,Online,Same Day
+O00797,C0094,2024-07-01,2024-07-05,Cancelled,Mobile App,Standard
+O00798,C0416,2025-05-30,2025-06-04,Returned,Mobile App,Same Day
+O00799,C0055,2025-07-09,2025-07-10,Shipped,In-store,Express
+O00800,C0323,2025-12-11,2025-12-19,Delivered,Online,Same Day
+O00801,C0122,2025-10-14,2025-10-21,Delivered,Online,Same Day
+O00802,C0310,2024-11-26,2024-11-27,Shipped,Online,Express
+O00803,C0496,2025-12-28,2026-01-01,Returned,Online,Same Day
+O00804,C0295,2024-04-28,2024-05-02,Delivered,Mobile App,Standard
+O00805,C0403,2024-12-26,2025-01-01,Delivered,In-store,Express
+O00806,C0486,2025-07-29,2025-08-05,Delivered,Online,Express
+O00807,C0105,2025-05-06,2025-05-08,Shipped,In-store,Standard
+O00808,C0231,2025-08-19,2025-08-24,Delivered,In-store,Express
+O00809,C0370,2025-08-07,2025-08-12,Delivered,Mobile App,Standard
+O00810,C0388,2025-11-14,2025-11-17,Returned,Mobile App,Express
+O00811,C0096,2025-12-28,2026-01-02,Delivered,Mobile App,Express
+O00812,C0101,2025-03-03,2025-03-09,Delivered,Online,Express
+O00813,C0444,2025-11-21,2025-11-25,Delivered,In-store,Express
+O00814,C0112,2025-06-30,2025-07-02,Delivered,Online,Express
+O00815,C0048,2024-10-19,2024-10-23,Delivered,Mobile App,Standard
+O00816,C0142,2025-03-08,2025-03-11,Cancelled,Mobile App,Same Day
+O00817,C0455,2024-01-14,2024-01-16,Delivered,Online,Same Day
+O00818,C0141,2025-06-19,2025-06-22,Delivered,Online,Standard
+O00819,C0032,2024-04-19,2024-04-27,Returned,Online,Same Day
+O00820,C0194,2024-01-26,2024-01-29,Delivered,In-store,Standard
+O00821,C0359,2025-01-25,2025-01-30,Delivered,Mobile App,Same Day
+O00822,C0311,2024-05-28,2024-05-29,Delivered,Online,Express
+O00823,C0203,2024-02-24,2024-02-27,Returned,Online,Same Day
+O00824,C0048,2025-11-17,2025-11-22,Delivered,In-store,Same Day
+O00825,C0320,2024-02-27,2024-02-29,Shipped,In-store,Same Day
+O00826,C0016,2024-07-23,2024-07-24,Delivered,Online,Same Day
+O00827,C0098,2024-09-30,2024-10-02,Shipped,In-store,Same Day
+O00828,C0386,2024-06-13,2024-06-18,Delivered,Online,Standard
+O00829,C0391,2024-10-20,2024-10-21,Delivered,In-store,Express
+O00830,C0371,2025-11-30,2025-12-05,Cancelled,Mobile App,Standard
+O00831,C0159,2024-09-13,2024-09-20,Delivered,Mobile App,Standard
+O00832,C0315,2024-05-29,2024-06-06,Cancelled,Mobile App,Express
+O00833,C0488,2024-03-04,2024-03-07,Cancelled,Online, standard 
+O00834,C0444,2025-12-08,2025-12-13,Shipped,Mobile App,Standard
+O00835,C0281,2024-10-29,2024-11-06,Shipped,Online,Same Day
+O00836,C0073,2024-07-27,2024-08-03,Returned,Mobile App,Same Day
+O00837,C0370,2025-07-08,2025-07-15,Returned,Online,Standard
+O00838,C0370,2024-02-03,2024-02-09,Returned,In-store,Same Day
+O00839,C0492,2025-01-02,2025-01-03,Cancelled,Online,Same Day
+O00840,C0358,2025-04-08,2025-04-11,Cancelled, in-store ,Express
+O00841,C0175,2024-04-14,2024-04-19,Delivered,Mobile App,Same Day
+O00842,C0270,2025-09-22,2025-09-28,Delivered,Mobile App,Standard
+O00843,C0102,2025-11-22,2025-11-24,Delivered,Mobile App,Same Day
+O00844,C0371,2025-07-29,2025-07-31,Delivered,Mobile App,Same Day
+O00845,C0016,2024-08-17,2024-08-19,Cancelled,In-store,Express
+O00846,C0269,2025-10-24,2025-10-28,Delivered,Mobile App,Express
+O00847,C0349,2025-07-28,2025-08-04,Delivered,In-store,Same Day
+O00848,C0116,2025-02-02,2025-02-09,Delivered,Mobile App,Express
+O00849,C0232,2024-08-31,2024-09-06,Delivered,In-store,Express
+O00850,C0275,2025-06-07,2025-06-08,Shipped,In-store,Same Day
+O00851,C0495,2025-12-13,2025-12-14,Returned,Mobile App,Same Day
+O00852,C0453,2024-10-21,2024-10-23,Cancelled,Online,Express
+O00853,C0052,2025-12-10,2025-12-14,Delivered,In-store,Express
+O00854,C0330,2025-11-11,2025-11-15,Delivered,Mobile App,Express
+O00855,C0468,2024-02-18,2024-02-21,Cancelled,In-store,Standard
+O00856,C0342,2025-01-25,2025-02-02,Delivered,Mobile App,Same Day
+O00857,C0147,2025-01-31,2025-02-03,Cancelled,Online,Same Day
+O00858,C0414,2025-03-02,2025-03-07,Shipped,Mobile App,Same Day
+O00859,C0011,2025-12-02,2025-12-07,Cancelled,Mobile App,Same Day
+O00860,C0400,2024-11-16,2024-11-23,Delivered,In-store,Same Day
+O00861,C0235,2025-07-19,2025-07-20,Shipped,Mobile App,Express
+O00862,C0344,2024-02-25,2024-03-02,Returned,Mobile App,Standard
+O00863,C0175,2024-01-14,2024-01-17,Delivered,In-store,Same Day
+O00864,C0473,2024-09-14,2024-09-15,Delivered,Mobile App,Express
+O00865,C0408,2024-07-26,2024-07-31,Delivered,Mobile App,Standard
+O00866,C0200,2025-09-27,2025-09-28,Delivered,Online,Express
+O00867,C0193,2025-03-29,2025-03-30,Cancelled,Mobile App,Same Day
+O00868,C0209,2024-08-18,2024-08-22,Delivered,Mobile App,Express
+O00869,C0366,2025-10-10,2025-10-13,Shipped,Mobile App,Express
+O00870,C0083,2025-12-22,2025-12-24,Cancelled,In-store,Standard
+O00871,C0489,2025-12-27,2026-01-02,Delivered,Mobile App,Standard
+O00872,C0041,2025-10-25,2025-10-28,Cancelled,Online,Express
+O00873,C0423,2025-01-11,2025-01-17,Cancelled,Online,Express
+O00874,C0304,2025-08-25,2025-08-28,Delivered,Mobile App,Express
+O00875,C0028,2025-07-13,2025-07-21,Delivered,Online,Same Day
+O00876,C0427,2025-09-09,2025-09-11,Delivered,In-store,Same Day
+O00877,C0252,2024-07-20,2024-07-28,Returned,Online,Express
+O00878,C0385,2024-07-17,2024-07-18,Shipped,In-store,Same Day
+O00879,C0187,2024-10-28,2024-11-04,Delivered,Mobile App,Standard
+O00880,C0045,2025-04-04,2025-04-10,Shipped,Online,Express
+O00881,C0291,2024-06-30,2024-07-08,Shipped,Mobile App,Standard
+O00882,C0409,2025-11-30,2025-12-04,Delivered,Mobile App,Same Day
+O00883,C0146,2024-03-17,2024-03-25,Delivered,Mobile App,Same Day
+O00884,C0494,2024-07-10,2024-07-12,Cancelled,Mobile App,Same Day
+O00885,C0433,2024-06-26,2024-06-29,Delivered,In-store,Same Day
+O00886,C0350,2025-06-10,2025-06-14,Returned,In-store,Standard
+O00887,C0461,2024-05-02,2024-05-05,Cancelled,Mobile App,Express
+O00888,C0072,2025-01-21,2025-01-26,Delivered,Online,Same Day
+O00889,C0100,2024-02-11,2024-02-13,Cancelled,In-store,Express
+O00890,C0273,2025-03-14,2025-03-22,Delivered,Online,Express
+O00891,C0201,2024-10-12,2024-10-18,Delivered,Online,Same Day
+O00892,C0062,2025-07-23,2025-07-25,Returned,Online,Express
+O00893,C0424,2024-09-27,2024-10-01,Delivered,Online,Standard
+O00894,C0219,2024-05-13,2024-05-19,Shipped,Online,Standard
+O00895,C0357,2024-06-13,2024-06-21,Cancelled,Mobile App,Standard
+O00896,C0121,2025-08-21,2025-08-27,Cancelled,In-store,Standard
+O00897,C0443,2024-09-18,2024-09-25,Cancelled,In-store,Same Day
+O00898,C0278,2024-01-06,2024-01-12,Returned,Mobile App,Same Day
+O00899,C0022,2024-12-04,2024-12-09,Delivered,In-store,Same Day
+O00900,C0036,2025-04-22,2025-04-23,Delivered,In-store,Express
+O00901,C0318,2025-12-27,2026-01-04,Returned,Online,Express
+O00902,C0361,2024-06-07,2024-06-13,Delivered,In-store,Standard
+O00903,C0033,2024-02-10,2024-02-14,Delivered,Mobile App,Standard
+O00904,C0267,2024-06-06,2024-06-13,Delivered,In-store,Express
+O00905,C0045,2024-11-26,2024-12-04,Returned,Online,Standard
+O00906,C0317,2025-09-03,2025-09-11,Delivered,In-store,Same Day
+O00907,C0235,2024-02-22,2024-02-26,Returned,Online,Express
+O00908,C0219,2025-10-02,2025-10-04,Delivered,Mobile App,Express
+O00909,C0482,2025-09-22,2025-09-27,Delivered,In-store,Standard
+O00910,C0488,2025-11-08,2025-11-10,Shipped,Online,Express
+O00911,C0369,2024-11-04,2024-11-08,Delivered,In-store,Same Day
+O00912,C0204,2025-05-17,2025-05-18,Returned,Mobile App,Standard
+O00913,C0379,2025-08-09,2025-08-15,Returned,Mobile App,Same Day
+O00914,C0165,2025-07-17,2025-07-25,Delivered,Online,Express
+O00915,C0048,2025-01-01,2025-01-05,Delivered,In-store,Express
+O00916,C0256,2024-03-15,2024-03-17,Delivered,Online,Express
+O00917,C0352,2025-12-25,2026-01-02,Returned,In-store,Express
+O00918,C0370,2024-11-21,2024-11-29,Delivered,Online,Same Day
+O00919,C0173,2025-06-22,2025-06-23,Delivered,Mobile App,Standard
+O00920,C0441,2024-08-13,2024-08-19,Delivered,Online,Standard
+O00921,C0110,2024-07-07,2024-07-13,Returned,Online,Same Day
+O00922,C0399,2025-06-17,2025-06-18,Delivered,Online,Express
+O00923,C0143,2024-03-10,2024-03-13,Delivered,Mobile App,Same Day
+O00924,C0067,2025-06-01,2025-06-06,Delivered,Mobile App,Same Day
+O00925,C0364,2024-06-12,2024-06-13,Delivered,Online,Standard
+O00926,C0394,2025-03-01,2025-03-09,Returned,In-store,Express
+O00927,C0429,2025-07-10,2025-07-18,Delivered,In-store,Standard
+O00928,C0052,2025-07-03,2025-07-10,Shipped, in-store ,Standard
+O00929,C0445,2025-02-17,2025-02-19,Returned,In-store,Same Day
+O00930,C0365,2024-04-04,2024-04-10,Delivered,Online,Standard
+O00931,C0094,2024-12-23,2024-12-29,Delivered,In-store,Express
+O00932,C0430,2024-08-14,2024-08-21,Shipped,In-store,Standard
+O00933,C0010,2024-08-06,2024-08-07,Delivered,In-store,Express
+O00934,C0020,2025-11-10,2025-11-15,Delivered,Mobile App,Standard
+O00935,C0162,2024-12-05,2024-12-07,Delivered,In-store,Standard
+O00936,C0307,2024-12-05,2024-12-12,Shipped,Mobile App,Same Day
+O00937,C0053,2025-01-04,2025-01-11,Shipped,Online,Standard
+O00938,C0391,2024-10-27,2024-11-03,Delivered,Online,Standard
+O00939,C0420,2024-08-11,2024-08-14,Cancelled,Online,Standard
+O00940,C0484,2025-09-25,2025-09-29,Delivered,In-store,Same Day
+O00941,C0156,2025-06-27,2025-06-30,Cancelled,Online,Standard
+O00942,C0089,2025-05-01,2025-05-02,Delivered,In-store,Same Day
+O00943,C0195,2025-07-28,2025-07-30,Cancelled,In-store,Same Day
+O00944,C0308,2025-10-26,2025-11-02,Returned,Mobile App,Same Day
+O00945,C0366,2024-01-10,2024-01-15,Delivered,Online,Same Day
+O00946,C0182,2024-04-27,2024-05-05,Delivered,Mobile App,Same Day
+O00947,C0220,2025-11-15,2025-11-20,Delivered,In-store,Same Day
+O00948,C0209,2024-12-20,2024-12-23,Delivered,Online,Same Day
+O00949,C0133,2025-04-01,2025-04-09,Shipped,Online,Same Day
+O00950,C0184,2024-09-03,,Returned,Online,Same Day
+O00951,C0465,2025-10-19,2025-10-24,Delivered,In-store,Standard
+O00952,C0033,2025-09-20,2025-09-28,Shipped,Mobile App,Standard
+O00953,C0444,2025-09-28,2025-10-06,Shipped,Mobile App,Standard
+O00954,C0404,2024-09-06,2024-09-12,Delivered,Mobile App,Standard
+O00955,C0196,2024-02-10,2024-02-15,Cancelled,Mobile App,Standard
+O00956,C0070,2025-11-29,2025-12-02,Returned,Online,Same Day
+O00957,C0211,2024-11-24,2024-11-27,Returned,Online,Same Day
+O00958,C0129,2025-01-25,2025-01-26,Delivered,In-store,Express
+O00959,C0443,2024-04-26,2024-05-04,Delivered,In-store,Express
+O00960,C0413,2025-01-30,2025-01-31,Cancelled,In-store,Standard
+O00961,C0095,2024-09-19,2024-09-25,Shipped,Mobile App,Express
+O00962,C0118,2025-07-07,2025-07-08,Delivered,Mobile App,Same Day
+O00963,C0314,2024-10-16,2024-10-23,Delivered,Online,Standard
+O00964,C0437,2024-01-26,2024-01-31,Cancelled,Mobile App,Same Day
+O00965,C0254,2025-06-13,2025-06-16,Cancelled,Online,Standard
+O00966,C0229,2025-01-18,2025-01-25,Delivered,In-store,Standard
+O00967,C0273,2025-06-10,2025-06-18,Delivered,Mobile App,Express
+O00968,C0450,2025-06-04,2025-06-10,Delivered,In-store,Standard
+O00969,C0174,2025-04-01,2025-04-04,Returned,Online,Standard
+O00970,C0225,2025-05-13,2025-05-17,Shipped,Online,Same Day
+O00971,C0420,2024-02-14,2024-02-22,Delivered,In-store,Same Day
+O00972,C0424,2024-10-30,2024-11-04,Delivered,In-store,Same Day
+O00973,C0118,2025-10-29,2025-11-02,Delivered,In-store,Standard
+O00974,C0259,2024-07-16,2024-07-18,Delivered,In-store,Express
+O00975,C0451,2024-11-24,2024-11-26,Delivered,In-store,Same Day
+O00976,C0306,2025-06-10,2025-06-13,Delivered,Mobile App,Express
+O00977,C0162,2024-03-25,2024-03-28,Shipped,In-store,Standard
+O00978,C0364,2024-04-08,2024-04-11,Delivered,In-store,Standard
+O00979,C0058,2024-06-20,2024-06-28,Returned,Online,Express
+O00980,C0418,2025-07-04,2025-07-05,Delivered,Online,Standard
+O00981,C0445,2025-06-30,2025-07-08,Cancelled,Mobile App,Express
+O00982,C0419,2024-01-08,2024-01-12,Delivered,In-store,Express
+O00983,C0333,2025-10-03,2025-10-05,Delivered,Mobile App,Same Day
+O00984,C0159,2024-03-08,2024-03-14,Shipped,Mobile App,Standard
+O00985,C0428,2024-08-03,2024-08-06,Shipped,Online,Express
+O00986,C0048,2025-11-17,2025-11-18,Delivered,Mobile App,Express
+O00987,C0473,2025-10-06,2025-10-11,Cancelled,Mobile App,Express
+O00988,C0189,2024-08-06,2024-08-10,Cancelled,In-store,Express
+O00989,C0291,2025-12-02,2025-12-09,Cancelled,Online,Express
+O00990,C0350,2025-03-10,2025-03-18,Returned,Mobile App,Standard
+O00991,C0012,2024-04-16,2024-04-19,Delivered,In-store,Same Day
+O00992,C0460,2024-07-29,2024-08-04,Cancelled,Online,Standard
+O00993,C0383,2025-07-04,2025-07-12,Delivered,In-store,Express
+O00994,C0224,2025-12-20,2025-12-23,Delivered,Online,Standard
+O00995,C0191,2025-03-21,2025-03-22,Shipped,In-store,Express
+O00996,C0481,2025-10-24,2025-10-25,Returned,Online,Same Day
+O00997,C0046,2024-03-14,2024-03-17,Shipped,Online,Same Day
+O00998,C0247,2025-12-03,2025-12-04,Delivered,In-store,Same Day
+O00999,C0454,2024-06-06,2024-06-08,Delivered,In-store,Standard
+O01000,C0003,2024-01-25,2024-01-30,Shipped,Mobile App,Same Day
+O01001,C0117,2025-04-15,2025-04-18,Returned,Mobile App,Same Day
+O01002,C0416,2024-12-05,2024-12-07,Cancelled,Online,Same Day
+O01003,C0024,2024-02-08,2024-02-14,Delivered,Mobile App,Same Day
+O01004,C0078,2024-03-30,2024-03-31,Shipped,In-store,Express
+O01005,C0496,2024-03-16,2024-03-22,Delivered,Online,Express
+O01006,C0230,2024-02-25,2024-03-02,Cancelled,In-store,Standard
+O01007,C0277,2024-07-01,2024-07-07,Delivered,Online,Standard
+O01008,C0352,2024-09-14,2024-09-17,Delivered,In-store,Express
+O01009,C0043,2025-07-25,2025-07-28,Returned,Online,Standard
+O01010,C0110,2024-03-13,2024-03-16,Returned,In-store,Same Day
+O01011,C0363,2025-08-11,2025-08-17,Returned,Mobile App,Standard
+O01012,C0460,2024-08-21,2024-08-23,Cancelled,Online,Express
+O01013,C0033,2024-09-21,2024-09-26,Delivered,Mobile App,Same Day
+O01014,C0184,2025-02-21,2025-02-25,Delivered,In-store,Same Day
+O01015,C0204,2025-02-01,2025-02-08,Cancelled,Mobile App,Standard
+O01016,C0225,2025-04-06,2025-04-11,Shipped, online ,Same Day
+O01017,C0292,2025-10-07,2025-10-12,Delivered,Mobile App,Same Day
+O01018,C0425,2025-02-18,2025-02-20,Delivered,In-store,Standard
+O01019,C0114,2025-03-19,2025-03-25,Delivered,Online,Standard
+O01020,C0008,2024-11-19,2024-11-21,Delivered,Online,Express
+O01021,C0304,2024-01-18,2024-01-25,Returned,In-store,Standard
+O01022,C0001,2025-02-02,2025-02-04,Shipped,Online,Express
+O01023,C0332,2025-11-20,2025-11-23,Cancelled,Online,Express
+O01024,C0371,2024-05-01,2024-05-07,Delivered,Mobile App,Standard
+O01025,C0241,2025-07-01,2025-07-03,Delivered,In-store,Same Day
+O01026,C0466,2024-01-07,2024-01-15,Cancelled,Online,Same Day
+O01027,C0387,2025-10-18,2025-10-21,Shipped,Online,Standard
+O01028,C0340,2025-09-25,2025-09-26,Delivered,In-store,Standard
+O01029,C0364,2024-03-05,2024-03-06,Delivered,Mobile App,Standard
+O01030,C0357,2025-08-22,2025-08-26,Delivered,Online,Standard
+O01031,C0203,2024-02-16,2024-02-17,Delivered,Mobile App,Standard
+O01032,C0351,2025-12-18,2025-12-21,Delivered,Mobile App,Standard
+O01033,C0495,2024-03-15,2024-03-20,Returned,Online,Same Day
+O01034,C0197,2025-01-01,2025-01-08,Delivered,Online,Standard
+O01035,C0097,2025-05-29,2025-06-02,Returned,Mobile App,Express
+O01036,C0496,2024-04-18,2024-04-23,Delivered,Online,Express
+O01037,C0436,2024-10-23,2024-10-24,Cancelled,Mobile App,Same Day
+O01038,C0465,2025-12-03,2025-12-05,Returned,Mobile App,Same Day
+O01039,C0487,2024-11-04,2024-11-08,Delivered,Online,Standard
+O01040,C0289,2025-09-13,2025-09-18,Returned,In-store,Express
+O01041,C0196,2024-03-29,2024-04-05,Delivered,Online,Express
+O01042,C0480,2024-10-15,2024-10-20,Cancelled,Mobile App,Standard
+O01043,C0204,2025-03-24,2025-04-01,Delivered,Online,Standard
+O01044,C0198,2025-01-25,2025-01-30,Delivered,Online,Same Day
+O01045,C0029,2025-02-08,2025-02-15,Shipped,Online,Same Day
+O01046,C0478,2025-11-07,2025-11-09,Delivered,In-store,Same Day
+O01047,C0433,2024-02-01,2024-02-09,Returned,Online,Standard
+O01048,C0350,2025-04-30,2025-05-07,Delivered,Online,Standard
+O01049,C0338,2024-06-09,2024-06-10,Delivered,Online,Standard
+O01050,C0294,2025-06-30,2025-07-02,Returned,Online,Express
+O01051,C0398,2024-08-13,2024-08-16,Shipped,Mobile App,Standard
+O01052,C0424,2024-05-19,2024-05-23,Returned,Online,Standard
+O01053,C0354,2025-02-04,2025-02-08,Returned,In-store,Standard
+O01054,C0311,2025-07-12,2025-07-14,Shipped,Mobile App,Standard
+O01055,C0458,2024-10-29,2024-11-01,Cancelled,Mobile App,Standard
+O01056,C0386,2025-10-11,2025-10-14,Delivered,Online,Standard
+O01057,C0344,2024-05-27,2024-05-30,Returned,Mobile App,Same Day
+O01058,C0125,2024-11-01,2024-11-09,Returned,Online,Standard
+O01059,C0343,2025-11-24,2025-11-28,Delivered,Mobile App,Express
+O01060,C0198,2025-10-25,2025-11-01,Delivered,Mobile App,Standard
+O01061,C0129,2025-01-17,2025-01-19,Cancelled,Online,Same Day
+O01062,C0369,2024-01-12,2024-01-14,Delivered,Online,Same Day
+O01063,C0255,2025-07-20,2025-07-23,Delivered,Online,Express
+O01064,C0444,2025-07-22,2025-07-30,Returned,Online,Standard
+O01065,C0273,2024-05-24,2024-06-01,Cancelled,In-store,Standard
+O01066,C0334,2024-05-06,2024-05-07,Shipped,In-store,Express
+O01067,C0323,2024-02-12,2024-02-18,Shipped,In-store,Standard
+O01068,C0094,2024-01-06,2024-01-08,Delivered,Online,Standard
+O01069,C0289,2025-08-09,2025-08-17,Returned,In-store,Express
+O01070,C0341,2025-09-02,2025-09-10,Shipped,In-store,Express
+O01071,C0209,2025-02-07,2025-02-13,Delivered,In-store,Same Day
+O01072,C0057,2025-07-04,2025-07-10,Returned,Online,Same Day
+O01073,C0154,2025-07-14,2025-07-16,Delivered,In-store,Same Day
+O01074,C0170,2024-03-28,2024-04-02,Delivered,Mobile App,Standard
+O01075,C0484,2024-11-08,2024-11-13,Delivered,Mobile App,Express
+O01076,C0304,2024-08-03,2024-08-10,Delivered,Online,Same Day
+O01077,C0354,2024-12-18,2024-12-20,Delivered,In-store,Standard
+O01078,C0291,2024-08-04,2024-08-09,Shipped,In-store,Standard
+O01079,C0055,2025-02-26,2025-02-28,Delivered,Online,Same Day
+O01080,C0221,2025-10-23,2025-10-27,Delivered,Online,Express
+O01081,C0425,2025-06-08,2025-06-11,Shipped,Mobile App,Same Day
+O01082,C0336,2024-05-25,2024-05-26,Delivered,In-store,Standard
+O01083,C0460,2024-06-13,2024-06-18,Delivered,In-store,Same Day
+O01084,C0033,2024-07-07,2024-07-12,Shipped,Online,Standard
+O01085,C0217,2024-08-14,2024-08-20,Shipped,Online,Express
+O01086,C0070,2025-09-23,2025-09-26,Delivered,In-store,Express
+O01087,C0240,2024-09-15,,Shipped,Mobile App,Same Day
+O01088,C0439,2024-07-17,2024-07-20,Shipped,In-store,Same Day
+O01089,C0467,2024-04-27,2024-05-02,Delivered,In-store,Standard
+O01090,C0084,2024-07-04,2024-07-07,Delivered,In-store,Standard
+O01091,C0134,2025-11-18,2025-11-20,Shipped,Mobile App,Same Day
+O01092,C0404,2025-08-03,2025-08-11,Returned,Mobile App,Standard
+O01093,C0379,2024-02-25,2024-02-29,Delivered,In-store,Standard
+O01094,C0495,2025-07-16,2025-07-17,Cancelled,Online,Same Day
+O01095,C0438,2025-04-17,2025-04-25,Delivered,In-store,Same Day
+O01096,C0092,2025-10-22,2025-10-28,Cancelled,Mobile App,Standard
+O01097,C0084,2025-07-16,2025-07-22,Delivered,In-store,Standard
+O01098,C0379,2024-03-15,2024-03-16,Returned,Mobile App,Same Day
+O01099,C0412,2024-10-24,2024-10-25,Delivered,In-store,Same Day
+O01100,C0337,2025-11-18,2025-11-21,Delivered,Mobile App,Same Day
+O01101,C0043,2024-03-09,2024-03-12,Delivered,Online,Same Day
+O01102,C0359,2024-09-13,2024-09-20,Cancelled,Online,Express
+O01103,C0089,2024-04-10,2024-04-15,Cancelled,Mobile App,Standard
+O01104,C0172,2024-07-21,2024-07-26,Returned,Mobile App,Same Day
+O01105,C0023,2025-08-17,2025-08-21,Delivered,Mobile App,Standard
+O01106,C0191,2025-05-13,2025-05-18,Returned,Mobile App,Same Day
+O01107,C0054,2024-12-04,2024-12-06,Cancelled,Mobile App,Express
+O01108,C0022,2024-12-31,2025-01-03,Shipped,Mobile App,Same Day
+O01109,C0397,2024-05-11,2024-05-13,Returned,Mobile App,Express
+O01110,C0009,2025-11-18,2025-11-20,Delivered,Online,Express
+O01111,C0442,2025-11-02,2025-11-10,Cancelled,Online,Express
+O01112,C0057,2024-08-28,2024-08-29,Returned,Online,Standard
+O01113,C0097,2024-04-12,2024-04-13,Delivered,In-store,Same Day
+O01114,C0001,2024-10-18,2024-10-21,Delivered,In-store,Same Day
+O01115,C0388,2025-09-26,2025-09-30,Shipped,Online,Standard
+O01116,C0259,2024-03-12,2024-03-14,Delivered,Mobile App,Same Day
+O01117,C0116,2024-07-17,2024-07-20,Returned,Online,Same Day
+O01118,C0253,2024-11-21,2024-11-23,Shipped,Mobile App,Standard
+O01119,C0319,2025-05-12,2025-05-20,Delivered,Mobile App,Express
+O01120,C0346,2025-04-06,2025-04-09,Delivered,Mobile App,Express
+O01121,C0115,2024-12-02,2024-12-07,Cancelled,Mobile App,Express
+O01122,C0153,2025-09-23,2025-09-24,Delivered,In-store,Express
+O01123,C0305,2025-11-06,2025-11-11,Shipped,Mobile App,Same Day
+O01124,C0058,2024-11-09,2024-11-17,Shipped,Online,Express
+O01125,C0136,2025-12-11,2025-12-17,Delivered,Online,Same Day
+O01126,C0072,2025-08-21,2025-08-22,Shipped,In-store,Express
+O01127,C0001,2024-06-05,2024-06-09,Cancelled,Mobile App,Standard
+O01128,C0243,2025-08-02,2025-08-04,Delivered,Mobile App,Express
+O01129,C0455,2025-08-03,2025-08-09,Cancelled,Mobile App,Standard
+O01130,C0050,2025-01-08,2025-01-13,Cancelled,Mobile App,Standard
+O01131,C0061,2024-11-19,2024-11-27,Cancelled,Online,Express
+O01132,C0385,2025-03-14,2025-03-21,Delivered,In-store,Same Day
+O01133,C0305,2024-06-21,2024-06-28,Delivered,In-store,Express
+O01134,C0177,2024-01-05,2024-01-12,Cancelled,In-store,Standard
+O01135,C0121,2024-11-16,2024-11-21,Delivered,In-store,Standard
+O01136,C0050,2024-09-09,2024-09-13,Delivered, in-store ,Standard
+O01137,C0477,2024-08-14,2024-08-22,Delivered,Online,Same Day
+O01138,C0285,2025-12-30,2026-01-05,Delivered,Mobile App,Express
+O01139,C0060,2025-10-18,2025-10-24,Cancelled,In-store,Express
+O01140,C0173,2025-03-22,2025-03-23,Delivered,In-store,Express
+O01141,C0327,2024-10-10,2024-10-16,Delivered,Online,Express
+O01142,C0309,2025-01-03,2025-01-04,Delivered,In-store,Standard
+O01143,C0020,2024-05-17,2024-05-25,Cancelled,Mobile App,Same Day
+O01144,C0244,2025-11-26,2025-11-27,Delivered,In-store,Same Day
+O01145,C0248,2024-12-05,2024-12-06,Cancelled,Online,Same Day
+O01146,C0245,2025-05-06,2025-05-11,Delivered,In-store,Express
+O01147,C0295,2025-04-18,2025-04-25,Delivered,Mobile App,Express
+O01148,C0296,2025-04-01,2025-04-05,Delivered,Mobile App,Same Day
+O01149,C0200,2025-01-02,2025-01-07,Delivered,Mobile App,Same Day
+O01150,C0027,2024-11-08,2024-11-11,Delivered,Online,Express
+O01151,C0475,2025-05-13,2025-05-18,Delivered,In-store,Express
+O01152,C0054,2025-07-18,2025-07-21,Delivered,Mobile App,Standard
+O01153,C0296,2024-04-21,2024-04-29,Delivered,Mobile App,Standard
+O01154,C0296,2024-06-28,2024-07-04,Delivered,In-store,Standard
+O01155,C0007,2025-10-23,2025-10-29,Returned,Online,Standard
+O01156,C0371,2025-09-13,2025-09-14,Shipped,Mobile App,Standard
+O01157,C0366,2024-03-24,2024-03-28,Shipped,In-store,Standard
+O01158,C0291,2024-10-14,2024-10-18,Delivered,In-store,Standard
+O01159,C0325,2024-05-23,2024-05-31,Delivered,Mobile App,Standard
+O01160,C0183,2025-07-05,2025-07-07,Delivered,Online,Express
+O01161,C0393,2024-07-20,2024-07-27,Returned,In-store,Standard
+O01162,C0357,2024-09-26,2024-10-02,Shipped,Mobile App,Standard
+O01163,C0070,2025-10-03,2025-10-07,Shipped,Online,Express
+O01164,C0347,2024-03-19,2024-03-27,Delivered,Online,Same Day
+O01165,C0134,2024-03-18,2024-03-19,Returned,Mobile App,Standard
+O01166,C0384,2024-01-20,2024-01-23,Shipped,In-store,Standard
+O01167,C0260,2025-06-03,2025-06-07,Shipped,Mobile App,Express
+O01168,C0310,2025-10-08,2025-10-10,Delivered,In-store,Standard
+O01169,C0313,2024-02-01,2024-02-07,Delivered,In-store,Express
+O01170,C0111,2025-08-18,2025-08-23,Delivered,In-store,Standard
+O01171,C0473,2025-08-15,2025-08-18,Delivered,In-store,Same Day
+O01172,C0254,2025-02-18,2025-02-21,Delivered,Online,Express
+O01173,C0274,2025-08-27,2025-08-28,Cancelled,Online,Standard
+O01174,C0280,2024-08-05,2024-08-13,Shipped,Mobile App,Same Day
+O01175,C0458,2024-02-07,2024-02-10,Shipped,Online,Same Day
+O01176,C0171,2025-07-18,2025-07-19,Cancelled,Online,Express
+O01177,C0232,2024-09-23,2024-09-26,Delivered,Online,Standard
+O01178,C0013,2025-07-10,2025-07-16,Delivered,Mobile App,Express
+O01179,C0477,2025-07-06,2025-07-09,Delivered,In-store,Standard
+O01180,C0139,2025-04-28,2025-05-01,Delivered,Mobile App,Same Day
+O01181,C0193,2025-10-31,2025-11-01,Cancelled,Online,Same Day
+O01182,C0116,2024-06-01,2024-06-09,Delivered,In-store,Standard
+O01183,C0057,2025-01-09,2025-01-11,Delivered,Online,Express
+O01184,C0031,2025-02-05,2025-02-10,Delivered,In-store,Express
+O01185,C0434,2024-08-16,2024-08-19,Cancelled,Online,Express
+O01186,C0312,2025-08-26,2025-08-29,Returned,Online,Express
+O01187,C0211,2024-10-24,2024-10-29,Delivered,In-store,Standard
+O01188,C0184,2024-05-17,2024-05-18,Delivered,Online,Standard
+O01189,C0381,2025-04-20,2025-04-27,Returned,In-store,Standard
+O01190,C0409,2025-05-28,2025-05-29,Delivered,Mobile App,Standard
+O01191,C0317,2025-06-06,2025-06-13,Delivered,Online,Same Day
+O01192,C0061,2024-04-02,2024-04-06,Delivered,In-store,Standard
+O01193,C0169,2025-02-10,2025-02-13,Cancelled,Mobile App,Express
+O01194,C0036,2025-01-07,2025-01-11,Delivered,In-store,Standard
+O01195,C0222,2025-05-29,2025-06-01,Shipped,Mobile App,Standard
+O01196,C0415,2024-01-11,2024-01-13,Delivered,Mobile App,Same Day
+O01197,C0457,2025-11-09,2025-11-12,Shipped,Online,Same Day
+O01198,C0211,2024-09-01,2024-09-04,Delivered,Online,Express
+O01199,C0322,2025-09-20,2025-09-26,Delivered,In-store,Same Day
+O01200,C0089,2025-12-01,2025-12-02,Delivered,In-store,Express
+O00236,C0227,2025-09-14,2025-09-15,Delivered,Mobile App,Same Day
+O00061,C0257,2024-05-03,2024-05-06,Shipped,Online,Express
+O01131,C0061,2024-11-19,2024-11-27,Cancelled,Online,Express
+O00391,C0388,2025-03-15,2025-03-19,Delivered,Mobile App,Standard
